@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QA Learn Hub — Робота</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="js/script.js"></script>
+</head>
+<body class="test-state-900">
+<nav class="fixed top-4 inset-x-4 z-50">
+    <div class="max-w-7xl mx-auto">
+        <div class="bg-slate-900/80 backdrop-blur-xl border border-white/10 shadow-2xl rounded-2xl px-6 h-20 flex justify-between items-center relative overflow-hidden">
+            <!-- Світловий ефект зверху -->
+            <div class="absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-violet-500/50 to-transparent"></div>
+            
+            <!-- Логотип -->
+            <a href="index.html" class="group flex items-center gap-2">
+                <div class="w-10 h-10 bg-indigo-600 rounded-xl flex items-center justify-center text-white font-black group-hover:rotate-12 transition-transform">QA</div>
+                <span class="text-xl font-black text-white tracking-tight">Learn<span class="text-indigo-400">Hub</span></span>
+            </a>
+
+            <div class="hidden md:flex items-center space-x-1">
+                <a href="index.html" class="px-4 py-2 rounded-lg text-slate-300 font-bold hover:text-indigo-400 hover:bg-indigo-500/5 transition-all">Головна</a>
+                <a href="courses.html" class="px-4 py-2 rounded-lg text-slate-300 font-bold hover:text-indigo-400 hover:bg-indigo-500/5 transition-all">Курси</a>
+                <a href="resources.html" class="px-4 py-2 rounded-lg text-slate-300 font-bold hover:text-indigo-400 hover:bg-indigo-500/5 transition-all">Ресурси</a>
+                <a href="jobs.html" class="relative px-4 py-2 text-indigo-400 font-bold group">
+                    Робота
+                    <span class="absolute bottom-0 left-4 right-4 h-0.5 bg-indigo-500 shadow-[0_0_12px_rgba(99,102,241,0.8)]"></span>
+                </a>
+                <a href="glossary.html" class="px-4 py-2 rounded-lg text-slate-300 font-bold hover:text-indigo-400 hover:bg-indigo-500/5 transition-all">Глосарій</a>
+                <a href="aboutus.html" class="px-4 py-2 rounded-lg text-slate-300 font-bold hover:text-indigo-400 hover:bg-indigo-500/5 transition-all">Про нас</a>
+            </div>
+            <button id="menu-btn" class="md:hidden text-white p-2">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden mt-2 bg-slate-900/95 backdrop-blur-xl border border-white/10 rounded-2xl p-4 shadow-2xl">
+            <div class="flex flex-col space-y-2 font-bold">
+                <a href="index.html" class="px-4 py-3 text-slate-300 hover:text-indigo-400 rounded-xl">Головна</a>
+                <a href="courses.html" class="px-4 py-3 text-slate-300 hover:text-indigo-400 rounded-xl">Курси</a>
+                <a href="resources.html" class="px-4 py-3 text-slate-300 hover:text-indigo-400 rounded-xl">Ресурси</a>
+                <a href="jobs.html" class="px-4 py-3 text-indigo-400 bg-indigo-500/5 rounded-xl">Робота</a>
+                <a href="glossary.html" class="px-4 py-3 text-slate-300 hover:text-indigo-400 rounded-xl">Глосарій</a>
+                <a href="aboutus.html" class="px-4 py-3 text-slate-300 hover:text-indigo-400 rounded-xl">Про нас</a>
+            </div>
+        </div>
+    </div>
+</nav>
+    <!-- Header Section -->
+    <section class="relative pt-40 pb-20 px-6 overflow-hidden">
+        <div class="relative z-10 max-w-7xl mx-auto text-center">
+            <span class="bg-gradient-to-r from-indigo-600 to-rose-500 text-white px-4 py-1.5 rounded-full text-sm font-extrabold uppercase tracking-widest mb-6 inline-block shadow-sm">
+                Твій перший офер
+            </span>
+            <h1 class="text-5xl md:text-6xl font-black mb-8 text-slate-900 tracking-tight leading-tight">
+                💼 Де Junior QA <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-rose-500">знайти роботу?</span>
+            </h1>
+            <p class="text-slate-600 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed font-medium">
+                Пошук першої роботи — це теж робота. Ми зібрали ключові майданчики, де рекрутери шукають саме початківців.
+            </p>
+        </div>
+    </section>
+
+    <!-- Платформи -->
+<section class="py-12 px-4 bg-gradient-to-br from-indigo-100 via-purple-200 to-violet-100 w-full border-y border-purple-100">
+    <div class="max-w-6xl mx-auto">
+    <div class="text-center mb-8">
+            <h2 class="text-3xl md:text-4xl font-black text-slate-900 mb-2 tracking-tight">
+                Де шукати <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-rose-500">роботу?</span>
+            </h2>
+            <p class="text-slate-600 font-bold text-sm uppercase tracking-wider">Топ платформ для старту в QA</p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 text-center">
+            <!-- Djinni -->
+            <div class="bg-white p-6 rounded-[1.5rem] border-b-8 border-emerald-500 shadow-md">
+                <div class="w-12 h-12 bg-emerald-50 rounded-xl flex items-center justify-center text-2xl mx-auto mb-4">🧞‍♂️</div>
+                <h3 class="text-xl font-bold mb-2 text-slate-800">Djinni</h3>
+                <p class="text-slate-500 mb-5 text-xs font-medium italic leading-snug">"Анонімний пошук, де рекрутери пишуть першими."</p>
+                <a href="https://djinni.co" class="inline-block w-full bg-emerald-500 text-white py-2 rounded-xl text-sm font-bold hover:bg-emerald-600 transition-colors">Відкрити Джині</a>
+            </div>
+
+            <!-- LinkedIn -->
+            <div class="bg-white p-6 rounded-[1.5rem] border-b-8 border-blue-500 shadow-md">
+                <div class="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center text-2xl mx-auto mb-4">🔗</div>
+                <h3 class="text-xl font-bold mb-2 text-slate-800">LinkedIn</h3>
+                <p class="text-slate-500 mb-5 text-xs font-medium italic leading-snug">"Твій цифровий паспорт в IT." Обов'язково для нетворку.</p>
+                <a href="https://linkedin.com" class="inline-block w-full bg-blue-500 text-white py-2 rounded-xl text-sm font-bold hover:bg-blue-600 transition-colors">Профіль</a>
+            </div>
+
+            <!-- DOU -->
+            <div class="bg-white p-6 rounded-[1.5rem] border-b-8 border-slate-700 shadow-md">
+                <div class="w-12 h-12 bg-slate-100 rounded-xl flex items-center justify-center text-2xl mx-auto mb-4">💻</div>
+                <h3 class="text-xl font-bold mb-2 text-slate-800">DOU</h3>
+                <p class="text-slate-500 mb-5 text-xs font-medium italic leading-snug">"Головна спільнота." Дивись розділ 'Перша робота'.</p>
+                <a href="https://jobs.dou.ua" class="inline-block w-full bg-slate-700 text-white py-2 rounded-xl text-sm font-bold hover:bg-slate-800 transition-colors">Вакансії</a>
+            </div>
+
+            <!-- robota.ua -->
+            <div class="bg-white p-6 rounded-[1.5rem] border-b-8 border-red-500 shadow-md">
+                <div class="w-12 h-12 bg-red-50 rounded-xl flex items-center justify-center text-2xl mx-auto mb-4">🚀</div>
+                <h3 class="text-xl font-bold mb-2 text-slate-800">robota.ua</h3>
+                <p class="text-slate-500 mb-5 text-xs font-medium italic leading-snug">Вакансії від великих українських продуктових компаній.</p>
+                <a href="https://robota.ua" class="inline-block w-full bg-red-500 text-white py-2 rounded-xl text-sm font-bold hover:bg-red-600 transition-colors">Шукати</a>
+            </div>
+
+            <!-- Work.ua -->
+            <div class="bg-white p-6 rounded-[1.5rem] border-b-8 border-sky-400 shadow-md">
+                <div class="w-12 h-12 bg-sky-50 rounded-xl flex items-center justify-center text-2xl mx-auto mb-4">👔</div>
+                <h3 class="text-xl font-bold mb-2 text-slate-800">Work.ua</h3>
+                <p class="text-slate-500 mb-5 text-xs font-medium italic leading-snug">Найбільша база вакансій з гнучкими фільтрами пошуку.</p>
+                <a href="https://work.ua" class="inline-block w-full bg-sky-500 text-white py-2 rounded-xl text-sm font-bold hover:bg-sky-600 transition-colors">Відкрити</a>
+            </div>
+
+            <!-- Glassdoor -->
+            <div class="bg-white p-6 rounded-[1.5rem] border-b-8 border-lime-500 shadow-md">
+                <div class="w-12 h-12 bg-lime-50 rounded-xl flex items-center justify-center text-2xl mx-auto mb-4">🏢</div>
+                <h3 class="text-xl font-bold mb-2 text-slate-800">Glassdoor</h3>
+                <p class="text-slate-500 mb-5 text-xs font-medium italic leading-snug">Перевіряй реальні відгуки про компанії та зарплати.</p>
+                <a href="https://glassdoor.com" class="inline-block w-full bg-lime-500 text-white py-2 rounded-xl text-sm font-bold hover:bg-lime-600 transition-colors">Відгуки</a>
+            </div>
+        </div>
+    </div>
+</section>
+    <!-- Поради -->
+   <section class="relative py-12 px-4 overflow-hidden">
+    <div class="relative z-10 max-w-5xl mx-auto">
+        <div class="text-center mb-10">
+            <h2 class="text-3xl md:text-4xl font-black text-slate-900 mb-4">
+                Поради, про які <span class="text-emerald-600 underline decoration-emerald-300 underline-offset-4">не пишуть</span> у підручниках
+            </h2>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-6">
+            <div class="bg-rose-50 p-8 rounded-[2rem] border-2 border-rose-200 shadow-lg relative overflow-hidden">
+                <div class="absolute -top-4 -right-4 text-7xl opacity-10 grayscale">🚫</div>
+                <h3 class="text-xl font-black text-rose-700 mb-4 flex items-center gap-2">
+                    <span class="bg-rose-600 text-white w-6 h-6 rounded-full flex items-center justify-center text-xs">!</span>
+                    Як точно НЕ отримати оффер:
+                </h3>
+                <ul class="space-y-3 text-slate-700 text-sm font-semibold">
+                    <li class="flex items-start gap-2"><span class="text-rose-500 font-bold">✕</span> Кажи: "Я просто хочу в IT, бо там багато платять"</li>
+                    <li class="flex items-start gap-2"><span class="text-rose-500 font-bold">✕</span> Сперечайся з інтерв'юером, що баг — це фіча</li>
+                    <li class="flex items-start gap-2"><span class="text-rose-500 font-bold">✕</span> Мовчи, коли не знаєш відповіді</li>
+                </ul>
+            </div>
+
+            <div class="bg-emerald-50 p-8 rounded-[2rem] border-2 border-emerald-200 shadow-lg relative overflow-hidden">
+                <div class="absolute -top-4 -right-4 text-7xl opacity-10 grayscale">💡</div>
+                <h3 class="text-xl font-black text-emerald-700 mb-4 flex items-center gap-2">
+                    <span class="bg-emerald-600 text-white w-6 h-6 rounded-full flex items-center justify-center text-xs">✓</span>
+                    QA-секрети успіху:
+                </h3>
+                <ul class="space-y-3 text-slate-700 text-sm font-semibold">
+                    <li class="flex items-start gap-2"><span class="text-emerald-500 font-bold">✔</span> Досліджуй продукт перед созвоном</li>
+                    <li class="flex items-start gap-2"><span class="text-emerald-500 font-bold">✔</span> Готуй питання про процеси</li>
+                    <li class="flex items-start gap-2"><span class="text-emerald-500 font-bold">✔</span> Будь чесним щодо знань</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="mt-10 bg-slate-900 rounded-[2rem] p-6 md:p-8 relative overflow-hidden">
+            <div class="absolute inset-0 bg-gradient-to-r from-emerald-500/10 to-cyan-500/10"></div>
+            
+            <div class="relative z-10 flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="text-center md:text-left flex-1">
+                    <h3 class="text-lg md:text-xl font-bold text-white mb-2">
+                        Пам'ятайте: кожна "відмовна" співбесіда — це безкоштовне тренування.
+                    </h3>
+                    <p class="text-emerald-400 font-black tracking-widest uppercase text-xs">
+                        Не зупиняйся, Junior! 🚀
+                    </p>
+                </div>
+
+                <div class="w-full md:w-1/4 max-w-[200px]">
+                    <img src="images/qa5.jpg" 
+                         alt="QA Training" 
+                         class="w-full h-auto rounded-xl shadow-xl transform hover:scale-105 transition-transform duration-300">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="py-12 px-4 bg-[#CCCCFF]">
+    <div class="max-w-6xl mx-auto font-sans">
+        <div class="text-center mb-4">
+            <h2 class="text-3xl font-black mb-2 tracking-tight">Чому не приходить Офер?</h2>
+            <p class="text-slate-300 max-w-xl mx-auto text-base font-semibold">Відверто про причини: від прогалин у знаннях до системних збоїв у рекрутингу.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+            <div class="bg-[#150b2e] border border-white/10 p-5 rounded-xl hover:border-indigo-500 hover:shadow-[0_0_25px_rgba(99,102,241,0.3)] transition-all group">
+                <div class="w-10 h-10 bg-indigo-600 rounded-lg flex items-center justify-center text-white mb-4 shadow-[0_0_15px_rgba(79,70,229,0.5)]">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                </div>
+                <h3 class="text-lg font-black text-white mb-2">Брак «бази»</h3>
+                <p class="text-slate-200 text-xs leading-relaxed font-medium">Ви знаєте інструменти, але плаваєте в теорії. Для джуна знання теорії — це обов'язковий фундамент.</p>
+            </div>
+            <div class="bg-[#150b2e] border border-white/10 p-5 rounded-xl hover:border-rose-500 hover:shadow-[0_0_25px_rgba(244,63,94,0.3)] transition-all group">
+                <div class="w-10 h-10 bg-rose-600 rounded-lg flex items-center justify-center text-white mb-4 shadow-[0_0_15px_rgba(225,29,72,0.5)]">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                </div>
+                <h3 class="text-lg font-black text-white mb-2">HR-зникання</h3>
+                <p class="text-slate-200 text-xs leading-relaxed font-medium">Вони пишуть і зникають, або мовчать після співбесіди. Вакансію могли заморозити, а фідбек дати "забули".</p>
+            </div>
+            <div class="bg-[#150b2e] border border-white/10 p-5 rounded-xl hover:border-sky-400 hover:shadow-[0_0_25px_rgba(56,189,248,0.3)] transition-all group">
+                <div class="w-10 h-10 bg-sky-500 rounded-lg flex items-center justify-center text-white mb-4 shadow-[0_0_15px_rgba(14,165,233,0.5)]">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M17 8h2a2 2 0 012 2v6a2 2 0 01-2 2h-2v4l-4-4H9a1.994 1.994 0 01-1.414-.586m0 0L11 14h4a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2v4l.586-.586z"></path></svg>
+                </div>
+                <h3 class="text-lg font-black text-white mb-2">«Cultural Fit»</h3>
+                <p class="text-slate-200 text-xs leading-relaxed font-medium">Якщо ви не підходите команді за вайбом (занадто пасивні або конфліктні) — оффера, скоріш за все, не буде.</p>
+            </div>
+            <div class="bg-[#150b2e] border border-white/10 p-5 rounded-xl hover:border-emerald-400 hover:shadow-[0_0_25px_rgba(52,211,153,0.3)] transition-all group">
+                <div class="w-10 h-10 bg-emerald-600 rounded-lg flex items-center justify-center text-white mb-4 shadow-[0_0_15px_rgba(5,150,105,0.5)]">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                </div>
+                <h3 class="text-lg font-black text-white mb-2">Погане CV</h3>
+                <p class="text-slate-200 text-xs leading-relaxed font-medium">Якщо в резюме немає чітких посилань на проєкти, рекрутер може закрити його вже за 5 секунд.</p>
+            </div>
+            <div class="bg-[#150b2e] border border-white/10 p-5 rounded-xl hover:border-amber-400 hover:shadow-[0_0_25px_rgba(251,191,36,0.3)] transition-all group">
+                <div class="w-10 h-10 bg-amber-600 rounded-lg flex items-center justify-center text-white mb-4 shadow-[0_0_15px_rgba(217,119,6,0.5)]">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                </div>
+                <h3 class="text-lg font-black text-white mb-2">Черга 500+</h3>
+                <p class="text-slate-200 text-xs leading-relaxed font-medium">Конкуренція шалена. Ви можете бути супер, але ваше резюме просто не встигли дочитати.</p>
+            </div>
+            <div class="bg-[#150b2e] border border-white/10 p-5 rounded-xl hover:border-violet-400 hover:shadow-[0_0_25px_rgba(167,139,250,0.3)] transition-all group">
+                <div class="w-10 h-10 bg-violet-600 rounded-lg flex items-center justify-center text-white mb-4 shadow-[0_0_15px_rgba(124,58,237,0.5)]">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                </div>
+                <h3 class="text-lg font-black text-white mb-2">Заморозка</h3>
+                <p class="text-slate-200 text-xs leading-relaxed font-medium">Компанія раптово змінює плани або бюджет. Вони зникають без пояснень через внутрішні фактори.</p>
+            </div>
+        </div>
+    </div>
+</section>
+    <!-- Секція Резюме -->
+   <section class="relative py-12 px-4 overflow-hidden">
+    <div class="relative z-10 max-w-5xl mx-auto bg-[#150b2e] rounded-[2rem] p-8 md:p-12 text-white shadow-2xl border border-white/10">
+        <div class="relative z-10 flex flex-col md:flex-row items-start gap-8">
+            <div class="md:w-3/5">
+                <h2 class="text-3xl font-black mb-6 italic leading-tight">Резюме — твій <span class="text-violet-400">перший тест</span></h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-3 text-sm font-bold">
+                    <div class="flex items-center gap-2">
+                        <span class="bg-violet-500/20 text-violet-400 p-1 rounded-md text-xs">✔</span> 
+                        Формат тільки PDF
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <span class="bg-violet-500/20 text-violet-400 p-1 rounded-md text-xs">✔</span> 
+                        Стек: SQL, API, Postman
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <span class="bg-violet-500/20 text-violet-400 p-1 rounded-md text-xs">✔</span> 
+                        GitHub: портфоліо
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <span class="bg-violet-500/20 text-violet-400 p-1 rounded-md text-xs">✔</span> 
+                        Англійська (реальний рівень)
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <span class="bg-violet-500/20 text-violet-400 p-1 rounded-md text-xs">✔</span> 
+                        Опис проєктів: роль + результат
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <span class="bg-violet-500/20 text-violet-400 p-1 rounded-md text-xs">✔</span> 
+                        Контакти: Telegram та LinkedIn
+                    </div>
+                </div>
+            </div>
+            
+            <div class="md:w-2/5 bg-white/5 p-6 rounded-2xl border border-white/10 backdrop-blur-sm">
+                <div class="flex items-center gap-2 mb-3">
+                    <div class="w-6 h-6 bg-violet-400 rounded-full flex items-center justify-center text-violet-900 text-[10px] font-black">HR</div>
+                    <h4 class="text-violet-400 font-bold uppercase text-xs tracking-wider">Порада:</h4>
+                </div>
+                <p class="italic text-base leading-relaxed text-violet-50/80">
+                    "Ми шукаємо конкретику. Замість 'тестував сайт' пишіть 'знайшов 15 критичних багів логіки та описав їх у Jira'."
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Альтернативні канали -->
+    <section class="relative py-8 px-4 overflow-hidden">
+    <div class="relative z-10 max-w-5xl mx-auto">
+        <h2 class="text-3xl font-black text-center mb-8 text-slate-900">Альтернативні <span class="text-emerald-600">канали</span></h2>
+        <div class="grid md:grid-cols-2 gap-6">
+            <div class="flex gap-4 p-6 bg-white rounded-[2rem] border-2 border-emerald-500/20 shadow-lg">
+                <div class="shrink-0 text-3xl bg-emerald-500 text-white w-12 h-12 flex items-center justify-center rounded-xl">✈️</div>
+                <div>
+                    <h4 class="font-bold text-lg mb-1 italic">Telegram-канали</h4>
+                    <ul class="text-slate-600 text-sm font-medium leading-relaxed">
+                        <li>• Підпишись на 'QA Jobs', 'Junior QA UA'</li>
+                        <li>• Монітор QA-спільноти для джунів</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="flex gap-4 p-6 bg-white rounded-[2rem] border-2 border-cyan-500/20 shadow-lg">
+                <div class="shrink-0 text-3xl bg-cyan-500 text-white w-12 h-12 flex items-center justify-center rounded-xl">🎓</div>
+                <div>
+                    <h4 class="font-bold text-lg mb-1 italic">Стажування</h4>
+                    <p class="text-slate-600 text-sm font-medium leading-relaxed">
+                        Слідкуй за <span class="text-cyan-600 font-bold">EPAM</span>, <span class="text-cyan-600 font-bold">Knubisoft</span> та GlobalLogic.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+  <footer class="bg-slate-950 text-white pt-20 pb-10 px-6 border-t border-white/5">
+    <div class="max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+            <div class="lg:col-span-1">
+                <div class="text-2xl font-black mb-6 tracking-tighter">
+                    QA Learn <span class="text-indigo-500">Hub</span>
+                </div>
+                <p class="text-slate-400 leading-relaxed text-sm">
+                    Перша в Україні повністю безкоштовна екосистема для тестувальників. Наша місія — зробити якісну IT-освіту доступною для кожного, незалежно від обставин.
+                </p>
+            </div>
+            <!-- Навігація -->
+            <div>
+                <h4 class="font-bold text-sm uppercase tracking-widest mb-6 text-slate-200">Навчання</h4>
+                <ul class="space-y-4 text-slate-400 text-sm">
+                    <li><a href="courses.html" class="hover:text-white transition-colors">Курси QA</a></li>
+                    <li><a href="https://www.english4it.online" class="hover:text-white transition-colors">Технічна англійська</a></li>
+                    <li><a href="https://www.istqb.guru/istqb-study-material/" class="hover:text-white transition-colors">Підготовка до ISTQB</a></li>
+                </ul>
+            </div>
+            <!--Ресурси -->
+            <div>
+                <h4 class="font-bold text-sm uppercase tracking-widest mb-6 text-slate-200">Матеріали</h4>
+                <ul class="space-y-4 text-slate-400 text-sm">
+                    <li><a href="https://itwiki.dev/qa" class="hover:text-white transition-colors">База знань (Wiki)</a></li>
+                    <li><a href="https://www.testrail.com/blog/software-test-tools/" class="hover:text-white transition-colors">Гайди по інструментах</a></li>
+                    <li><a href="https://strongqa.com/qa-portal/testing-docs-templates" class="hover:text-white transition-colors">Шаблони документації</a></li>
+                    <li><a href="https://dou.ua" class="hover:text-white transition-colors">Кар'єрний блог</a></li>
+                </ul>
+            </div>
+            <!--Підтримка -->
+            <div>
+                <h4 class="font-bold text-sm uppercase tracking-widest mb-6 text-slate-200">Контакти</h4>
+                <div class="text-slate-400 text-sm leading-relaxed mb-4">
+                    З питань партнерства чи волонтерства пишіть на нашу пошту:
+                </div>
+                <a href="mailto:support@qalearnhub.ua" class="text-indigo-400 font-bold hover:text-indigo-300 transition-colors">
+                    support@qalearnhub.ua
+                </a>
+            </div>
+        </div>
+        <div class="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-slate-500 text-xs">
+                © 2026 QA Learn Hub. Created by Veronika Lebedovska
+            </div>
+            <div class="flex gap-8 text-xs text-slate-500 font-medium">
+                <a href="privacy.html" class="hover:text-slate-300 transition-colors">Політика конфіденційності</a>
+                <a href="terms.html" class="hover:text-slate-300 transition-colors">Умови використання</a>
+            </div>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

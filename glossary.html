@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QA Learn Hub — Глосарій</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="js/script.js"></script>
+</head>
+<body class="bg-sky-50/30 text-slate-900">
+<!-- Навігація -->
+<nav class="fixed top-4 inset-x-4 z-50">
+    <div class="max-w-7xl mx-auto">
+        <div class="bg-slate-900/80 backdrop-blur-xl border border-white/10 shadow-2xl rounded-2xl px-6 h-20 flex justify-between items-center relative overflow-hidden">
+            <div class="absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-violet-500/50 to-transparent"></div>
+            
+            <a href="index.html" class="group flex items-center gap-2">
+                <div class="w-10 h-10 bg-indigo-600 rounded-xl flex items-center justify-center text-white font-black group-hover:rotate-12 transition-transform">QA</div>
+                <span class="text-xl font-black text-white tracking-tight">Learn<span class="text-indigo-400">Hub</span></span>
+            </a>
+
+            <div class="hidden md:flex items-center space-x-1">
+                <a href="index.html" class="px-4 py-2 rounded-lg text-slate-300 font-bold hover:text-indigo-400 hover:bg-indigo-500/5 transition-all">Головна</a>
+                <a href="courses.html" class="px-4 py-2 rounded-lg text-slate-300 font-bold hover:text-indigo-400 hover:bg-indigo-500/5 transition-all">Курси</a>
+                <a href="resources.html" class="px-4 py-2 rounded-lg text-slate-300 font-bold hover:text-indigo-400 hover:bg-indigo-500/5 transition-all">Ресурси</a>
+                <a href="jobs.html" class="px-4 py-2 rounded-lg text-slate-300 font-bold hover:text-indigo-400 hover:bg-indigo-500/5 transition-all">Робота</a>
+                
+                <!-- Активний пункт: Глосарій -->
+                <a href="glossary.html" class="relative px-4 py-2 text-indigo-400 font-bold group">
+                    Глосарій
+                    <span class="absolute bottom-0 left-4 right-4 h-0.5 bg-indigo-500 shadow-[0_0_12px_rgba(99,102,241,0.8)]"></span>
+                </a>
+
+                <a href="aboutus.html" class="px-4 py-2 rounded-lg text-slate-300 font-bold hover:text-indigo-400 hover:bg-indigo-500/5 transition-all">Про нас</a>
+            </div>
+
+            <button id="menu-btn" class="md:hidden text-white p-2">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden mt-2 bg-slate-900/95 backdrop-blur-xl border border-white/10 rounded-2xl p-4 shadow-2xl">
+            <div class="flex flex-col space-y-2 font-bold">
+                <a href="index.html" class="px-4 py-3 text-slate-300 hover:text-indigo-400 rounded-xl">Головна</a>
+                <a href="courses.html" class="px-4 py-3 text-slate-300 hover:text-indigo-400 rounded-xl">Курси</a>
+                <a href="resources.html" class="px-4 py-3 text-slate-300 hover:text-indigo-400 rounded-xl">Ресурси</a>
+                <a href="jobs.html" class="px-4 py-3 text-slate-300 hover:text-indigo-400 rounded-xl">Робота</a>
+                <a href="glossary.html" class="px-4 py-3 text-indigo-400 bg-indigo-500/5 rounded-xl">Глосарій</a>
+                <a href="aboutus.html" class="px-4 py-3 text-slate-300 hover:text-indigo-400 rounded-xl">Про нас</a>
+            </div>
+        </div>
+    </div>
+</nav>
+<!-- Заголовок -->
+<section class="pt-40 pb-12 px-6 text-center">
+    <div class="max-w-4xl mx-auto">
+        <h1 class="text-5xl md:text-6xl font-black mb-8 leading-tight italic">Словник <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-rose-500">QA-термінів</span></h1>
+        <p class="text-xl text-slate-900 max-w-2xl mx-auto leading-relaxed">
+            Розуміння термінології — це 50% успіху на співбесіді. Ми зібрали базу понять, які кожен тестувальник повинен знати напам'ять.
+        </p>
+    </div>
+</section>
+<div class="max-w-4xl mx-auto px-4 mb-4">
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <div class="relative group p-4 bg-white rounded-xl shadow-sm border border-slate-100 hover:border-indigo-300 transition-all duration-300 overflow-hidden">
+            <div class="absolute -right-2 -top-2 text-indigo-50 opacity-10 group-hover:opacity-20 transition-opacity">
+                <svg class="w-16 h-16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg>
+            </div>
+            <span class="block text-2xl font-black text-indigo-600">60+</span>
+            <span class="text-[10px] uppercase tracking-widest text-slate-400 font-bold">Термінів</span>
+            <p class="mt-1 text-xs text-slate-900 leading-relaxed text-left font-medium">Визначення для підготовки до технічних інтерв'ю.</p>
+        </div>
+
+        <div class="relative group p-4 bg-white rounded-xl shadow-sm border border-slate-100 hover:border-indigo-300 transition-all duration-300 overflow-hidden">
+            <div class="absolute -right-2 -top-2 text-indigo-50 opacity-10 group-hover:opacity-20 transition-opacity">
+                <svg class="w-16 h-16" fill="currentColor" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16m-7 6h7"/></svg>
+            </div>
+            <span class="block text-2xl font-black text-indigo-600">16</span>
+            <span class="text-[10px] uppercase tracking-widest text-slate-400 font-bold">Категорій</span>
+            <p class="mt-1 text-xs text-slate-900 leading-relaxed text-left font-medium">Від типів тестування до роботи з базами даних.</p>
+        </div>
+
+        <div class="relative group p-4 bg-white rounded-xl shadow-sm border border-slate-100 hover:border-indigo-300 transition-all duration-300 overflow-hidden">
+            <div class="absolute -right-2 -top-2 text-indigo-50 opacity-10 group-hover:opacity-20 transition-opacity">
+                <svg class="w-16 h-16" fill="currentColor" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <span class="block text-2xl font-black text-indigo-600">QA</span>
+            <span class="text-[10px] uppercase tracking-widest text-slate-400 font-bold">Фокус</span>
+            <p class="mt-1 text-xs text-slate-900 leading-relaxed text-left font-medium">Матеріал базується на реальних кейсах IT-компаній.</p>
+        </div>
+    </div>
+</div>
+<!-- Основна сітка глосарію -->
+<main class="py-12 px-4">
+    <section class="py-12 px-6 bg-slate-50 rounded-[3rem] mx-4 md:mx-10 shadow-sm border border-slate-100">
+        <div class="max-w-5xl mx-auto">
+            <div class="mb-10 text-center">
+                <h2 class="text-2xl md:text-4xl font-black text-slate-800 mb-3">📖 Словник QA Engineer</h2>
+                <p class="text-sm md:text-base text-slate-600 font-medium">База ключових термінів, розбита за категоріями для зручного навчання.</p>
+            </div>
+        <!-- Контейнер "Папки" -->
+        <div class="bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden">
+            
+            <!-- Вкладиші (Таби) -->
+            <div class="flex flex-wrap border-b border-slate-200 bg-slate-100/50" id="tabs-header">
+                <button onclick="openTab(event, 'testing')" class="tab-btn active px-6 py-4 text-sm font-bold transition-all border-b-2 border-indigo-600 text-indigo-600 bg-white">Види тестування</button>
+                <button onclick="openTab(event, 'api')" class="tab-btn px-6 py-4 text-sm font-bold text-slate-500 hover:text-indigo-600 transition-all border-b-2 border-transparent">API & Web</button>
+                <button onclick="openTab(event, 'sql')" class="tab-btn px-6 py-4 text-sm font-bold text-slate-500 hover:text-indigo-600 transition-all border-b-2 border-transparent">MySQL / БД</button>
+                <button onclick="openTab(event, 'management')" class="tab-btn px-6 py-4 text-sm font-bold text-slate-500 hover:text-indigo-600 transition-all border-b-2 border-transparent">Естимації, Моделі розробки</button>
+                <button onclick="openTab(event, 'levels')" class="tab-btn px-6 py-4 text-sm font-bold text-slate-500 hover:text-indigo-600 transition-all border-b-2 border-transparent">Техніки тест-дизайну</button>
+                <button onclick="openTab(event, 'docs')" class="tab-btn px-6 py-4 text-sm font-bold text-slate-500 hover:text-indigo-600 transition-all border-b-2 border-transparent">Документація</button>
+                <button onclick="openTab(event, 'devops')" class="tab-btn px-6 py-4 text-sm font-bold text-slate-500 hover:text-indigo-600 transition-all border-b-2 border-transparent">CI/CD & DevTools</button>
+                <button onclick="openTab(event, 'levels-v')" class="tab-btn px-6 py-4 text-sm font-bold text-slate-500 hover:text-indigo-600 transition-all border-b-2 border-transparent">Рівні тестування, Валідація/Верифікація</button>
+                <button onclick="openTab(event, 'sdlc-stlc')" class="tab-btn px-6 py-4 text-sm font-bold text-slate-500 hover:text-indigo-600 transition-all border-b-2 border-transparent">SDLC / STLC</button>
+                <button onclick="openTab(event, 'qa-qc')" class="tab-btn px-6 py-4 text-sm font-bold text-slate-500 hover:text-indigo-600 transition-all border-b-2 border-transparent">QA / QC / Testing</button>
+                <button onclick="openTab(event, 'requirements')" class="tab-btn px-6 py-4 text-sm font-bold text-slate-500 hover:text-indigo-600 transition-all border-b-2 border-transparent">Вимоги (Requirements)</button>
+                <button onclick="openTab(event, 'automation')" class="tab-btn px-6 py-4 text-sm font-bold text-slate-500 hover:text-indigo-600 transition-all border-b-2 border-transparent">Основи автоматизації</button>
+                <button onclick="openTab(event, 'lifecycle')" class="tab-btn px-6 py-4 text-sm font-bold text-slate-500 hover:text-indigo-600 transition-all border-b-2 border-transparent">Життєвий цикл багу</button>
+                <button onclick="openTab(event, 'box-testing')" class="tab-btn px-6 py-4 text-sm font-bold text-slate-500 hover:text-indigo-600 transition-all border-b-2 border-transparent">Методи (Box Testing)</button>
+                <button onclick="openTab(event, 'principles')" class="tab-btn px-6 py-4 text-sm font-bold text-slate-500 hover:text-indigo-600 transition-all border-b-2 border-transparent">Принципи тестування</button>
+                <button onclick="openTab(event, 'environments')" class="tab-btn px-6 py-4 text-sm font-bold text-slate-500 hover:text-indigo-600 transition-all border-b-2 border-transparent">Тестові середовища</button>
+            </div>
+            <div class="p-6 md:p-10">
+ <!-- Категорія: Види тестування -->
+<div id="testing" class="tab-content block space-y-10">
+    
+    <!-- 1. ТЕСТУВАННЯ ЗМІН (Change-related) -->
+    <section>
+        <div class="flex items-center gap-3 mb-6 border-b border-rose-100 pb-2">
+            <span class="px-3 py-1 bg-rose-600 text-white text-xs font-black rounded-full">CHANGE-RELATED</span>
+            <h4 class="text-xl font-black text-rose-900 uppercase italic">Тестування змін</h4>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div>
+                <dt class="font-black text-rose-600 text-lg uppercase tracking-tight">Regression testing</dt>
+                <dd class="text-slate-600 mt-1 text-sm">Проводиться після внесення змін. Використовується список тест-кейсів для перевірки відсутності нових відхилень та справності попереднього функціоналу.</dd>
+            </div>
+            <div>
+                <dt class="font-black text-rose-600 text-lg uppercase tracking-tight">Smoke testing</dt>
+                <dd class="text-slate-600 mt-1 text-sm">Перевірка базової функціональності: підтвердження того, що основні функції працюють без помилок, що дозволяє переходити до глибших тестів.</dd>
+            </div>
+            <div>
+                <dt class="font-black text-rose-600 text-lg uppercase tracking-tight">Sanity testing</dt>
+                <dd class="text-slate-600 mt-1 text-sm">Вузькоспрямована перевірка ключових областей, на які могли вплинути зміни, без глибокого занурення в деталі.</dd>
+            </div>
+            <div>
+                <dt class="font-black text-rose-600 text-lg uppercase tracking-tight">Adaptation Testing</dt>
+                <dd class="text-slate-600 mt-1 text-sm">Перевірка успішної адаптації програми до нових вимог, що виникли внаслідок внесених змін.</dd>
+            </div>
+            <div>
+                <dt class="font-black text-rose-600 text-lg uppercase tracking-tight">Patch testing</dt>
+                <dd class="text-slate-600 mt-1 text-sm">Перевірка коректності та стабільності оновлень (патчів), їх встановлення без збоїв та небажаних побічних ефектів.</dd>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. ТЕСТУВАННЯ ПРОДУКТИВНОСТІ (Performance) -->
+    <section>
+        <div class="flex items-center gap-3 mb-6 border-b border-amber-100 pb-2">
+            <span class="px-3 py-1 bg-amber-500 text-white text-xs font-black rounded-full">PERFORMANCE</span>
+            <h4 class="text-xl font-black text-amber-900 uppercase italic">Тестування продуктивності</h4>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div>
+                <dt class="font-black text-amber-600 text-lg uppercase tracking-tight">Load testing</dt>
+                <dd class="text-slate-600 mt-1 text-sm">Перевірка системи зі збільшенням навантаження від мінімального до максимального для виявлення меж її роботи.</dd>
+            </div>
+            <div>
+                <dt class="font-black text-amber-600 text-lg uppercase tracking-tight">Stress testing</dt>
+                <dd class="text-slate-600 mt-1 text-sm">Перевірка при навантаженнях, що перевищують допустимі, для моніторингу реакції на перевантаження та виявлення точок збою.</dd>
+            </div>
+            <div>
+                <dt class="font-black text-amber-600 text-lg uppercase tracking-tight">Recovery Testing</dt>
+                <dd class="text-slate-600 mt-1 text-sm">Перевірка здатності системи відновлюватися після стану збою або відмови.</dd>
+            </div>
+            <div>
+                <dt class="font-black text-amber-600 text-lg uppercase tracking-tight">Stability Testing</dt>
+                <dd class="text-slate-600 mt-1 text-sm">Тривала перевірка під середнім навантаженням для виявлення витоку ресурсів або накопичення помилок.</dd>
+            </div>
+            <div>
+                <dt class="font-black text-amber-600 text-lg uppercase tracking-tight">Load time testing</dt>
+                <dd class="text-slate-600 mt-1 text-sm">Оцінка швидкості завантаження різних ресурсів: веб-сторінок, баз даних та додатків.</dd>
+            </div>
+            <div>
+                <dt class="font-black text-amber-600 text-lg uppercase tracking-tight">Resource performance testing</dt>
+                <dd class="text-slate-600 mt-1 text-sm">Оцінка використання ресурсів: оперативної пам’яті (RAM), пропускної здатності мережі та навантаження на процесор.</dd>
+            </div>
+            <div>
+                <dt class="font-black text-amber-600 text-lg uppercase tracking-tight">Scalability testing</dt>
+                <dd class="text-slate-600 mt-1 text-sm">Перевірка збереження продуктивності ПЗ при значному збільшенні навантаження або обсягу даних.</dd>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. НЕФУНКЦІОНАЛЬНЕ ТЕСТУВАННЯ (Non-Functional) -->
+    <section>
+        <div class="flex items-center gap-3 mb-6 border-b border-indigo-100 pb-2">
+            <span class="px-3 py-1 bg-indigo-600 text-white text-xs font-black rounded-full">NON-FUNCTIONAL</span>
+            <h4 class="text-xl font-black text-indigo-900 uppercase italic">Нефункціональне тестування</h4>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div>
+                <dt class="font-black text-indigo-600 text-lg uppercase tracking-tight">User Interface testing</dt>
+                <dd class="text-slate-600 mt-1 text-sm">Перевірка коректності відображення дизайну, графічних елементів та процесу взаємодії користувача з програмою.</dd>
+            </div>
+            <div>
+                <dt class="font-black text-indigo-600 text-lg uppercase tracking-tight">UX testing</dt>
+                <dd class="text-slate-600 mt-1 text-sm">Перевірка комфортності, зрозумілості та логіки користування продуктом для кінцевого споживача.</dd>
+            </div>
+            <div>
+                <dt class="font-black text-indigo-600 text-lg uppercase tracking-tight">Installation testing</dt>
+                <dd class="text-slate-600 mt-1 text-sm">Процес перевірки процедури встановлення та деінсталяції ПЗ на цільових пристроях.</dd>
+            </div>
+            <div>
+                <dt class="font-black text-indigo-600 text-lg uppercase tracking-tight">Security testing</dt>
+                <dd class="text-slate-600 mt-1 text-sm">Пошук вразливостей та загроз для запобігання витоку конфіденційних даних (може бути як функціональним, так і нефункціональним).</dd>
+            </div>
+            <div>
+                <dt class="font-black text-indigo-600 text-lg uppercase tracking-tight">Compatibility testing</dt>
+                <dd class="text-slate-600 mt-1 text-sm">Перевірка коректної роботи ПЗ у різних операційних системах (Windows, iOS, Android) та браузерах.</dd>
+            </div>
+            <div>
+                <dt class="font-black text-indigo-600 text-lg uppercase tracking-tight">Configuration testing</dt>
+                <dd class="text-slate-600 mt-1 text-sm">Перевірка працездатності на різних версіях ОС/браузерів, з різною роздільною здатністю екрана та апаратним забезпеченням.</dd>
+            </div>
+            <div>
+                <dt class="font-black text-indigo-600 text-lg uppercase tracking-tight">Localization testing</dt>
+                <dd class="text-slate-600 mt-1 text-sm">Перевірка адаптації застосунку під мовні особливості, формати дат, валют та культурні нюанси регіону.</dd>
+            </div>
+            <div>
+                <dt class="font-black text-indigo-600 text-lg uppercase tracking-tight">Accessibility testing</dt>
+                <dd class="text-slate-600 mt-1 text-sm">Перевірка доступності програмного забезпечення для людей з обмеженими можливостями.</dd>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. МОБІЛЬНЕ ТЕСТУВАННЯ (Mobile Specific) -->
+    <section class="bg-slate-50 p-6 rounded-3xl border border-slate-200">
+        <div class="flex items-center gap-3 mb-6 border-b border-slate-200 pb-2">
+            <span class="px-3 py-1 bg-slate-800 text-white text-xs font-black rounded-full">MOBILE</span>
+            <h4 class="text-xl font-black text-slate-800 uppercase italic">Мобільне тестування</h4>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div>
+                <dt class="font-black text-slate-700 text-lg uppercase tracking-tight italic">Interrupt Testing</dt>
+                <dd class="text-slate-700 mt-1 text-sm italic">Перевірка реакції додатка на зовнішні фактори: вхідні дзвінки, повідомлення, розряд батареї або втрату мережі.</dd>
+            </div>
+            <div>
+                <dt class="font-black text-slate-700 text-lg uppercase tracking-tight italic">Resource Consumption</dt>
+                <dd class="text-slate-700 mt-1 text-sm italic">Аналіз споживання оперативної пам'яті, заряду акумулятора та трафіку на мобільних пристроях.</dd>
+            </div>
+        </div>
+    </section>
+</div>
+                <!-- Категорія: API & Web -->
+                <div id="api" class="tab-content hidden space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <dt class="font-black text-rose-600 text-lg uppercase tracking-tight">REST API</dt>
+                            <dd class="text-slate-600 mt-1">Архітектурний стиль взаємодії компонентів через HTTP протокол.</dd>
+                        </div>
+                        <div>
+                            <dt class="font-black text-rose-600 text-lg uppercase tracking-tight">Endpoint</dt>
+                            <dd class="text-slate-600 mt-1">Кінцева точка (URL), за якою API отримує доступ до ресурсів системи.</dd>
+                        </div>
+                        <div>
+                            <dt class="font-black text-rose-600 text-lg uppercase tracking-tight">JSON</dt>
+                            <dd class="text-slate-600 mt-1">Легкий формат обміну даними, який легко читається як людьми, так і машинами.</dd>
+                        </div>
+                        <div>
+                            <dt class="font-black text-rose-600 text-lg uppercase tracking-tight">HTTP Status Codes</dt>
+                            <dd class="text-slate-600 mt-1">Коди відповіді сервера (200 - OK, 404 - Not Found, 500 - Server Error).</dd>
+                        </div>
+                        <div>
+                            <dt class="font-black text-rose-600 text-lg uppercase tracking-tight">Query Parameters</dt>
+                            <dd class="text-slate-600 mt-1">Частина URL після знаку '?', що використовується для фільтрації або сортування даних.</dd>
+                        </div>
+                        <div>
+                            <dt class="font-black text-rose-600 text-lg uppercase tracking-tight">Payload (Body)</dt>
+                            <dd class="text-slate-600 mt-1">Основні дані, які передаються у запиті POST або PUT.</dd>
+                        </div>
+                        <div>
+                            <dt class="font-black text-rose-600 text-lg uppercase tracking-tight">CRUD</dt>
+                            <dd class="text-slate-600 mt-1">Абревіатура для базових операцій: Create, Read, Update, Delete.</dd>
+                        </div>
+                        <div>
+                            <dt class="font-black text-rose-600 text-lg uppercase tracking-tight">Cookies</dt>
+                            <dd class="text-slate-600 mt-1">Маленькі фрагменти даних, які зберігаються у браузері для ідентифікації користувача.</dd>
+                        </div>
+                        <div>
+                            <dt class="font-black text-rose-600 text-lg uppercase tracking-tight">Environment</dt>
+                            <dd class="text-slate-600 mt-1">Середовище, де розгорнуто додаток (Dev, QA/Staging, Production).</dd>
+                        </div>
+                        <div>
+                            <dt class="font-black text-rose-600 text-lg uppercase tracking-tight">Postman</dt>
+                            <dd class="text-slate-600 mt-1">Популярний інструмент для тестування та розробки API.</dd>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Категорія: MySQL / БД -->
+                <div id="sql" class="tab-content hidden space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <dt class="font-black text-emerald-600 text-lg uppercase tracking-tight">SQL (Structured Query Language)</dt>
+                            <dd class="text-slate-600 mt-1">Мова структурованих запитів для роботи з реляційними базами даних.</dd>
+                        </div>
+                        <div>
+                            <dt class="font-black text-emerald-600 text-lg uppercase tracking-tight">Primary Key</dt>
+                            <dd class="text-slate-600 mt-1">Унікальний ідентифікатор кожного запису в таблиці.</dd>
+                        </div>
+                        <div>
+                            <dt class="font-black text-emerald-600 text-lg uppercase tracking-tight">Foreign Key</dt>
+                            <dd class="text-slate-600 mt-1">Поле в одній таблиці, яке посилається на Primary Key в іншій таблиці.</dd>
+                        </div>
+                        <div>
+                            <dt class="font-black text-emerald-600 text-lg uppercase tracking-tight">SELECT</dt>
+                            <dd class="text-slate-600 mt-1">Запит для вибору (читання) даних з бази.</dd>
+                        </div>
+                        <div>
+                            <dt class="font-black text-emerald-600 text-lg uppercase tracking-tight">JOIN</dt>
+                            <dd class="text-slate-600 mt-1">Операція об'єднання даних з двох або більше таблиць на основі зв'язку між ними.</dd>
+                        </div>
+                        <div>
+                            <dt class="font-black text-emerald-600 text-lg uppercase tracking-tight">Index</dt>
+                            <dd class="text-slate-600 mt-1">Структура, яка пришвидшує пошук даних у таблиці.</dd>
+                        </div>
+                        <div>
+                            <dt class="font-black text-emerald-600 text-lg uppercase tracking-tight">Transaction</dt>
+                            <dd class="text-slate-600 mt-1">Послідовність операцій, яка виконується як єдине ціле (все або нічого).</dd>
+                        </div>
+                        <div>
+                            <dt class="font-black text-emerald-600 text-lg uppercase tracking-tight">Normalization</dt>
+                            <dd class="text-slate-600 mt-1">Процес організації даних у БД для зменшення надмірності.</dd>
+                        </div>
+                        <div>
+                            <dt class="font-black text-emerald-600 text-lg uppercase tracking-tight">Query</dt>
+                            <dd class="text-slate-600 mt-1">Конкретний запит до бази даних на мові SQL.</dd>
+                        </div>
+                        <div>
+                            <dt class="font-black text-emerald-600 text-lg uppercase tracking-tight">Database Schema</dt>
+                            <dd class="text-slate-600 mt-1">Логічна структура, яка описує, як організовані дані в базі.</dd>
+                        </div>
+                    </div>
+                </div>
+
+               <!-- Категорія: Естимації та Процеси -->
+<div id="management" class="tab-content hidden space-y-6">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Моделі розробки -->
+        <div class="md:col-span-2 border-b border-slate-100 pb-2">
+            <h4 class="text-sm font-bold text-slate-400 uppercase tracking-widest">Моделі розробки (SDLC Models)</h4>
+        </div>
+        <div>
+            <dt class="font-black text-amber-600 text-lg uppercase tracking-tight">Waterfall</dt>
+            <dd class="text-slate-600 mt-1">Каскадна модель, де кожна наступна фаза починається лише після повного завершення попередньої. Жорстка структура без можливості повернення назад.</dd>
+        </div>
+        <div>
+            <dt class="font-black text-amber-600 text-lg uppercase tracking-tight">Agile</dt>
+            <dd class="text-slate-600 mt-1">Гнучка методологія розробки, що базується на ітеративному підході, постійному фідбеку від замовника та готовності до змін.</dd>
+        </div>
+        <div>
+            <dt class="font-black text-amber-600 text-lg uppercase tracking-tight">Scrum</dt>
+            <dd class="text-slate-600 mt-1">Фреймворк Agile, де робота ведеться короткими циклами (спринтами) з чітко визначеними ролями (Scrum Master, PO) та зустрічами.</dd>
+        </div>
+        <div>
+            <dt class="font-black text-amber-600 text-lg uppercase tracking-tight">Kanban</dt>
+            <dd class="text-slate-600 mt-1">Метод управління потоком роботи, що фокусується на візуалізації завдань на дошці та обмеженні кількості одночасних задач (WIP limits).</dd>
+        </div>
+        <div>
+            <dt class="font-black text-amber-600 text-lg uppercase tracking-tight">Incremental Model</dt>
+            <dd class="text-slate-600 mt-1">Модель, де продукт створюється частинами (інкрементами). Кожна нова версія додає певну функціональність до попередньої.</dd>
+        </div>
+
+        <!-- Естимації та терміни -->
+        <div class="md:col-span-2 border-b border-slate-100 pb-2 mt-4">
+            <h4 class="text-sm font-bold text-slate-400 uppercase tracking-widest">Естимації та Артефакти</h4>
+        </div>
+        <div>
+            <dt class="font-black text-amber-600 text-lg uppercase tracking-tight">Estimation</dt>
+            <dd class="text-slate-600 mt-1">Оцінка часу або ресурсів, необхідних для виконання завдання.</dd>
+        </div>
+        <div>
+            <dt class="font-black text-amber-600 text-lg uppercase tracking-tight">Story Points</dt>
+            <dd class="text-slate-600 mt-1">Відносна одиниця вимірювання складності задачі в Agile (часто базується на числах Фібоначчі).</dd>
+        </div>
+        <div>
+            <dt class="font-black text-amber-600 text-lg uppercase tracking-tight">Sprint</dt>
+            <dd class="text-slate-600 mt-1">Фіксований період часу (зазвичай 2-4 тижні), за який команда виконує певний обсяг роботи.</dd>
+        </div>
+        <div>
+            <dt class="font-black text-amber-600 text-lg uppercase tracking-tight">Backlog</dt>
+            <dd class="text-slate-600 mt-1">Пріоритезований список усіх завдань (User Stories, Bugs), які необхідно виконати в рамках проєкту.</dd>
+        </div>
+        <div>
+            <dt class="font-black text-amber-600 text-lg uppercase tracking-tight">Definition of Done (DoD)</dt>
+            <dd class="text-slate-600 mt-1">Узгоджений список критеріїв, яким має відповідати задача, щоб вважатися повністю завершеною (напр. код рев'ю, тести пройдені).</dd>
+        </div>
+        <div>
+            <dt class="font-black text-amber-600 text-lg uppercase tracking-tight">Acceptance Criteria</dt>
+            <dd class="text-slate-600 mt-1">Специфічні умови, за яких конкретна User Story вважається реалізованою правильно з точки зору бізнесу.</dd>
+        </div>
+        <div>
+            <dt class="font-black text-amber-600 text-lg uppercase tracking-tight">Severity</dt>
+            <dd class="text-slate-600 mt-1">Ступінь технічного впливу дефекту на працездатність системи (Blocker, Critical, Major, Minor).</dd>
+        </div>
+        <div>
+            <dt class="font-black text-amber-600 text-lg uppercase tracking-tight">Priority</dt>
+            <dd class="text-slate-600 mt-1">Почерговість виправлення багу, що визначається його бізнес-важливістю для замовника.</dd>
+        </div>
+    </div>
+</div>
+                <!-- Категорія: Рівні та Дизайн -->
+<div id="levels" class="tab-content hidden space-y-6">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div>
+            <dt class="font-black text-cyan-600 text-lg uppercase tracking-tight">Equivalence Partitioning</dt>
+            <dd class="text-slate-600 mt-1">Техніка тест-дизайну, де вхідні дані розбиваються на групи, що очікувано обробляються однаково.</dd>
+        </div>
+        <div>
+            <dt class="font-black text-cyan-600 text-lg uppercase tracking-tight">Boundary Value Analysis</dt>
+            <dd class="text-slate-600 mt-1">Перевірка поведінки системи на межах розподілу класів еквівалентності (мінімум, максимум, трохи більше/менше межі).</dd>
+        </div>
+        <div>
+            <dt class="font-black text-cyan-600 text-lg uppercase tracking-tight">Decision Table</dt>
+            <dd class="text-slate-600 mt-1">Таблиця, що показує комбінації вхідних умов та відповідних їм дій системи.</dd>
+        </div>
+        <div>
+            <dt class="font-black text-cyan-600 text-lg uppercase tracking-tight">State Transition</dt>
+            <dd class="text-slate-600 mt-1">Техніка, що базується на зміні станів системи залежно від вхідних подій.</dd>
+        </div>
+        <div>
+            <dt class="font-black text-cyan-600 text-lg uppercase tracking-tight">Pairwise Testing</dt>
+            <dd class="text-slate-600 mt-1">Метод формування тестових наборів, де кожна пара параметрів перевіряється хоча б один раз.</dd>
+        </div>
+    </div>
+</div>
+
+<!-- Категорія: Документація -->
+<div id="docs" class="tab-content hidden space-y-6">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div>
+            <dt class="font-black text-purple-600 text-lg uppercase tracking-tight">Test Case</dt>
+            <dd class="text-slate-600 mt-1">Набір вхідних даних, умов виконання та очікуваних результатів для перевірки конкретної функції.</dd>
+        </div>
+        <div>
+            <dt class="font-black text-purple-600 text-lg uppercase tracking-tight">Checklist</dt>
+            <dd class="text-slate-600 mt-1">Список перевірок, які потрібно виконати, без деталізації кроків.</dd>
+        </div>
+        <div>
+            <dt class="font-black text-purple-600 text-lg uppercase tracking-tight">Test Strategy</dt>
+            <dd class="text-slate-600 mt-1">Високорівневий документ, що описує підходи до тестування на рівні всієї компанії або великого проєкту.</dd>
+        </div>
+        <div>
+            <dt class="font-black text-purple-600 text-lg uppercase tracking-tight">Traceability Matrix</dt>
+            <dd class="text-slate-600 mt-1">Таблиця, що пов’язує вимоги з відповідними тест-кейсами для контролю покриття.</dd>
+        </div>
+        <div>
+            <dt class="font-black text-purple-600 text-lg uppercase tracking-tight">Test Summary Report</dt>
+            <dd class="text-slate-600 mt-1">Звіт за результатами тестування, що містить статистику знайдених багів та висновок про якість продукту.</dd>
+        </div>
+        <div>
+            <dt class="font-black text-purple-600 text-lg uppercase tracking-tight">Requirement</dt>
+            <dd class="text-slate-600 mt-1">Опис того, що має робити система або якою вона має бути.</dd>
+        </div>
+        <div>
+            <dt class="font-black text-purple-600 text-lg uppercase tracking-tight">Bug Report</dt>
+            <dd class="text-slate-600 mt-1">Документ, що описує дефект ПЗ та кроки для його відтворення.</dd>
+        </div>
+         <div>
+            <dt class="font-black text-purple-600 text-lg uppercase tracking-tight">Test Plan</dt>
+            <dd class="text-slate-600 mt-1">Документ, що описує стратегію, ресурси, графік та обсяг робіт з тестування.</dd>
+        </div>
+    </div>
+</div>
+
+<!-- Категорія: CI/CD & DevTools -->
+<div id="devops" class="tab-content hidden space-y-6">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div>
+            <dt class="font-black text-blue-600 text-lg uppercase tracking-tight">Continuous Integration (CI)</dt>
+            <dd class="text-slate-600 mt-1">Практика частого злиття коду в основну гілку з автоматичним запуском тестів та збірок.</dd>
+        </div>
+        <div>
+            <dt class="font-black text-blue-600 text-lg uppercase tracking-tight">Continuous Delivery (CD)</dt>
+            <dd class="text-slate-600 mt-1">Процес автоматичної підготовки коду до релізу після успішного проходження всіх тестів.</dd>
+        </div>
+        <div>
+            <dt class="font-black text-blue-600 text-lg uppercase tracking-tight">Pipeline</dt>
+            <dd class="text-slate-600 mt-1">Автоматизований ланцюжок дій (build, test, deploy), через який проходить код від розробки до виходу.</dd>
+        </div>
+        <div>
+            <dt class="font-black text-blue-600 text-lg uppercase tracking-tight">Chrome DevTools</dt>
+            <dd class="text-slate-600 mt-1">Вбудований у браузер інструмент для налагодження, аналізу запитів (Network) та перегляду DOM-дерева.</dd>
+        </div>
+        <div>
+            <dt class="font-black text-blue-600 text-lg uppercase tracking-tight">Console</dt>
+            <dd class="text-slate-600 mt-1">Вкладка в DevTools для перегляду логів, помилок JavaScript та виконання команд.</dd>
+        </div>
+        <div>
+            <dt class="font-black text-blue-600 text-lg uppercase tracking-tight">Network Tab</dt>
+            <dd class="text-slate-600 mt-1">Інструмент для моніторингу всіх мережевих запитів сторінки, перегляду статус-кодів та Payload.</dd>
+        </div>
+        <div>
+            <dt class="font-black text-blue-600 text-lg uppercase tracking-tight">Docker</dt>
+            <dd class="text-slate-600 mt-1">Платформа для контейнеризації, що дозволяє запускати додатки в ізольованому середовищі.</dd>
+        </div>
+        <div>
+            <dt class="font-black text-blue-600 text-lg uppercase tracking-tight">Jenkins / GitHub Actions</dt>
+            <dd class="text-slate-600 mt-1">Інструменти для автоматизації процесів CI/CD.</dd>
+        </div>
+    </div>
+</div>
+<!-- Категорія: Рівні та V-Model -->
+<div id="levels-v" class="tab-content hidden space-y-6">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div>
+            <dt class="font-black text-violet-600 text-lg uppercase tracking-tight">Unit Testing</dt>
+            <dd class="text-slate-600 mt-1">Рівень тестування окремих модулів або функцій коду (зазвичай робиться девами через JUnit/TestNG).</dd>
+        </div>
+        <div>
+            <dt class="font-black text-violet-600 text-lg uppercase tracking-tight">Integration Testing</dt>
+            <dd class="text-slate-600 mt-1">Перевірка взаємодії між різними компонентами системи або різними сервісами (API).</dd>
+        </div>
+        <div>
+            <dt class="font-black text-violet-600 text-lg uppercase tracking-tight">System Testing</dt>
+            <dd class="text-slate-600 mt-1">Тестування всієї системи в цілому на відповідність вимогам (End-to-End сценарії).</dd>
+        </div>
+        <div>
+            <dt class="font-black text-violet-600 text-lg uppercase tracking-tight">Acceptance Testing</dt>
+            <dd class="text-slate-600 mt-1">Фінальний етап перевірки продукту перед релізом (часто за участю замовника або кінцевого користувача).</dd>
+        </div>
+        <div class="md:col-span-2 border-t border-slate-100 pt-4">
+            <dt class="font-black text-rose-500 text-lg uppercase tracking-tight">Verification vs Validation</dt>
+            <dd class="text-slate-600 mt-1">
+                <strong>Verification:</strong> Чи правильно ми робимо? (Перевірка документації, планів, коду).<br>
+                <strong>Validation:</strong> Чи те ми зробили? (Перевірка готового продукту на відповідність потребам користувача).
+            </dd>
+        </div>
+    </div>
+</div>
+<!-- Категорія: QA / QC / Testing -->
+<div id="qa-qc" class="tab-content hidden space-y-6">
+    <div class="bg-indigo-50 p-6 rounded-3xl mb-6 border border-indigo-100">
+        <h4 class="text-indigo-900 font-black uppercase italic mb-2">Глобальна різниця</h4>
+        <p class="text-slate-700 text-sm leading-relaxed">
+            Важливо пам'ятати ієрархію: <strong>QA</strong> — це про процеси, <strong>QC</strong> — це про продукт, а <strong>Testing</strong> — це основний інструмент контролю якості.
+        </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- QA -->
+        <div class="relative p-5 bg-white rounded-2xl border-2 border-emerald-500 shadow-sm">
+            <span class="absolute -top-3 left-5 px-2 bg-emerald-500 text-white text-[10px] font-black rounded">PROCESS ORIENTED</span>
+            <dt class="font-black text-emerald-700 text-xl uppercase tracking-tighter">QA</dt>
+            <dd class="text-slate-600 mt-2 text-sm">
+                <strong>Quality Assurance</strong> — сукупність заходів, спрямованих на <em>попередження</em> появи дефектів. Це про створення правильних процесів розробки, щоб баги не виникали в принципі.
+            </dd>
+        </div>
+
+        <!-- QC -->
+        <div class="relative p-5 bg-white rounded-2xl border-2 border-amber-500 shadow-sm">
+            <span class="absolute -top-3 left-5 px-2 bg-amber-500 text-white text-[10px] font-black rounded">PRODUCT ORIENTED</span>
+            <dt class="font-black text-amber-700 text-xl uppercase tracking-tighter">QC</dt>
+            <dd class="text-slate-600 mt-2 text-sm">
+                <strong>Quality Control</strong> — перевірка готового продукту на відповідність вимогам. Це процес <em>виявлення</em> дефектів у вже створеному функціоналі.
+            </dd>
+        </div>
+
+        <!-- Testing -->
+        <div class="relative p-5 bg-white rounded-2xl border-2 border-rose-500 shadow-sm">
+            <span class="absolute -top-3 left-5 px-2 bg-rose-500 text-white text-[10px] font-black rounded">ACTION ORIENTED</span>
+            <dt class="font-black text-rose-700 text-xl uppercase tracking-tighter">Testing</dt>
+            <dd class="text-slate-600 mt-2 text-sm">
+                <strong>Тестування</strong> — це безпосередньо виконання тестів (мануальних або автоматизованих) для пошуку багів. Складова частина Quality Control.
+            </dd>
+        </div>
+    </div>
+
+    <!-- Порівняльна таблиця для зручності -->
+    <div class="mt-8 overflow-hidden rounded-2xl border border-slate-200">
+        <table class="w-full text-left border-collapse">
+            <thead class="bg-slate-800 text-white text-xs uppercase">
+                <tr>
+                    <th class="p-4">Характеристика</th>
+                    <th class="p-4 border-l border-slate-700">QA</th>
+                    <th class="p-4 border-l border-slate-700">QC</th>
+                </tr>
+            </thead>
+            <tbody class="text-sm text-slate-700">
+                <tr class="border-b border-slate-100">
+                    <td class="p-4 font-bold bg-slate-50">Мета</td>
+                    <td class="p-4 italic">Запобігти помилкам</td>
+                    <td class="p-4 italic">Знайти помилки</td>
+                </tr>
+                <tr class="border-b border-slate-100">
+                    <td class="p-4 font-bold bg-slate-50">Фокус</td>
+                    <td class="p-4">Процес (Як робити?)</td>
+                    <td class="p-4">Результат (Що зроблено?)</td>
+                </tr>
+                <tr>
+                    <td class="p-4 font-bold bg-slate-50">Тип підходу</td>
+                    <td class="p-4 text-emerald-600 font-bold">Проактивний</td>
+                    <td class="p-4 text-amber-600 font-bold">Реактивний</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+<!-- Категорія: SDLC / STLC -->
+<div id="sdlc-stlc" class="tab-content hidden space-y-8">
+    
+    <!-- SDLC Секція -->
+    <div>
+        <div class="flex items-center gap-3 mb-6">
+            <span class="px-3 py-1 bg-slate-800 text-white text-xs font-black rounded-full">PROCESS</span>
+            <h4 class="text-xl font-black text-slate-800 uppercase italic">SDLC (Software Development Life Cycle)</h4>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div class="p-4 bg-slate-50 rounded-2xl border-l-4 border-slate-400">
+                <span class="text-xs font-bold text-slate-400">01. ПЛАНУВАННЯ</span>
+                <p class="text-sm text-slate-700 font-bold mt-1">Визначення цілей, ресурсів та строків проєкту.</p>
+            </div>
+            <div class="p-4 bg-slate-50 rounded-2xl border-l-4 border-slate-400">
+                <span class="text-xs font-bold text-slate-400">02. АНАЛІЗ</span>
+                <p class="text-sm text-slate-700 font-bold mt-1">Збір та документація вимог від замовника.</p>
+            </div>
+            <div class="p-4 bg-slate-50 rounded-2xl border-l-4 border-slate-400">
+                <span class="text-xs font-bold text-slate-400">03. ДИЗАЙН</span>
+                <p class="text-sm text-slate-700 font-bold mt-1">Проєктування архітектури системи та інтерфейсів.</p>
+            </div>
+            <div class="p-4 bg-slate-50 rounded-2xl border-l-4 border-slate-400">
+                <span class="text-xs font-bold text-slate-400">04. РОЗРОБКА</span>
+                <p class="text-sm text-slate-700 font-bold mt-1">Написання коду розробниками згідно з дизайном.</p>
+            </div>
+            <div class="p-4 bg-slate-50 rounded-2xl border-l-4 border-slate-400">
+                <span class="text-xs font-bold text-slate-400">05. ТЕСТУВАННЯ</span>
+                <p class="text-sm text-slate-700 font-bold mt-1">Перевірка продукту на баги та відповідність вимогам.</p>
+            </div>
+            <div class="p-4 bg-slate-50 rounded-2xl border-l-4 border-slate-400">
+                <span class="text-xs font-bold text-slate-400">06. ПІДТРИМКА</span>
+                <p class="text-sm text-slate-700 font-bold mt-1">Реліз та виправлення помилок, що виникли в користувачів.</p>
+            </div>
+        </div>
+    </div>
+
+    <hr class="border-slate-100">
+
+    <!-- STLC Секція -->
+    <div>
+        <div class="flex items-center gap-3 mb-6">
+            <span class="px-3 py-1 bg-indigo-600 text-white text-xs font-black rounded-full">QUALITY</span>
+            <h4 class="text-xl font-black text-indigo-800 uppercase italic">STLC (Software Testing Life Cycle)</h4>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="group p-5 rounded-2xl border border-indigo-100 hover:bg-indigo-50 transition-colors">
+                <dt class="font-black text-indigo-600 text-lg">Requirement Analysis</dt>
+                <dd class="text-slate-600 mt-1 text-sm">Вивчення вимог на предмет тестувальності. QA команда визначає, що саме потрібно тестувати.</dd>
+            </div>
+            <div class="group p-5 rounded-2xl border border-indigo-100 hover:bg-indigo-50 transition-colors">
+                <dt class="font-black text-indigo-600 text-lg">Test Planning</dt>
+                <dd class="text-slate-600 mt-1 text-sm">Створення Test Plan, вибір інструментів, оцінка ризиків та ресурсів.</dd>
+            </div>
+            <div class="group p-5 rounded-2xl border border-indigo-100 hover:bg-indigo-50 transition-colors">
+                <dt class="font-black text-indigo-600 text-lg">Test Case Development</dt>
+                <dd class="text-slate-600 mt-1 text-sm">Написання тест-кейсі та підготовка тестових даних (Data Preparation).</dd>
+            </div>
+            <div class="group p-5 rounded-2xl border border-indigo-100 hover:bg-indigo-50 transition-colors">
+                <dt class="font-black text-indigo-600 text-lg">Environment Setup</dt>
+                <dd class="text-slate-600 mt-1 text-sm">Налаштування серверів, баз даних та пристроїв, де буде проводитись тестування.</dd>
+            </div>
+            <div class="group p-5 rounded-2xl border border-indigo-100 hover:bg-indigo-50 transition-colors">
+                <dt class="font-black text-indigo-600 text-lg">Test Execution</dt>
+                <dd class="text-slate-600 mt-1 text-sm">Виконання тестів, реєстрація багів та перевірка виправлень (Retesting).</dd>
+            </div>
+            <div class="group p-5 rounded-2xl border border-indigo-100 hover:bg-indigo-50 transition-colors">
+                <dt class="font-black text-indigo-600 text-lg">Test Cycle Closure</dt>
+                <dd class="text-slate-600 mt-1 text-sm">Аналіз результатів, створення Summary Report та завершення циклу тестування.</dd>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Категорія: Вимоги -->
+<div id="requirements" class="tab-content hidden space-y-6">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Типи вимог -->
+        <div class="md:col-span-2 border-b border-slate-100 pb-2">
+            <h4 class="text-sm font-bold text-slate-400 uppercase tracking-widest">Класифікація вимог</h4>
+        </div>
+        <div>
+            <dt class="font-black text-fuchsia-600 text-lg uppercase tracking-tight">Business Requirements</dt>
+            <dd class="text-slate-600 mt-1">Високорівневі цілі організації або замовника (навіщо створюється продукт?).</dd>
+        </div>
+        <div>
+            <dt class="font-black text-fuchsia-600 text-lg uppercase tracking-tight">User Requirements</dt>
+            <dd class="text-slate-600 mt-1">Опис завдань, які користувачі повинні мати змогу виконувати в системі (User Stories / Use Cases).</dd>
+        </div>
+        <div>
+            <dt class="font-black text-fuchsia-600 text-lg uppercase tracking-tight">Functional Requirements</dt>
+            <dd class="text-slate-600 mt-1">Визначають, що система повинна робити (функції, розрахунки, обробка даних).</dd>
+        </div>
+        <div>
+            <dt class="font-black text-fuchsia-600 text-lg uppercase tracking-tight">Non-Functional Requirements</dt>
+            <dd class="text-slate-600 mt-1">Визначають, як система повинна працювати (продуктивність, безпека, зручність, надійність).</dd>
+        </div>
+
+        <!-- Характеристики вимог -->
+        <div class="md:col-span-2 border-b border-slate-100 pb-2 mt-4">
+            <h4 class="text-sm font-bold text-slate-400 uppercase tracking-widest">Якості хороших вимог</h4>
+        </div>
+        <div class="md:col-span-2 grid grid-cols-2 md:grid-cols-3 gap-4">
+            <div class="p-3 bg-fuchsia-50 rounded-xl border border-fuchsia-100">
+                <span class="block font-black text-fuchsia-700">Атомарність</span>
+                <span class="text-xs text-slate-500 text-balance">Вимога описує одну конкретну річ.</span>
+            </div>
+            <div class="p-3 bg-fuchsia-50 rounded-xl border border-fuchsia-100">
+                <span class="block font-black text-fuchsia-700">Недвозначність</span>
+                <span class="text-xs text-slate-500 text-balance">Має лише одне тлумачення.</span>
+            </div>
+            <div class="p-3 bg-fuchsia-50 rounded-xl border border-fuchsia-100">
+                <span class="block font-black text-fuchsia-700">Повнота</span>
+                <span class="text-xs text-slate-500 text-balance">Містить всю необхідну інформацію.</span>
+            </div>
+            <div class="p-3 bg-fuchsia-50 rounded-xl border border-fuchsia-100">
+                <span class="block font-black text-fuchsia-700">Тестувальність</span>
+                <span class="text-xs text-slate-500 text-balance">Можна перевірити за допомогою тестів.</span>
+            </div>
+            <div class="p-3 bg-fuchsia-50 rounded-xl border border-fuchsia-100">
+                <span class="block font-black text-fuchsia-700">Несуперечливість</span>
+                <span class="text-xs text-slate-500 text-balance">Не конфліктує з іншими вимогами.</span>
+            </div>
+            <div class="p-3 bg-fuchsia-50 rounded-xl border border-fuchsia-100">
+                <span class="block font-black text-fuchsia-700">Актуальність</span>
+                <span class="text-xs text-slate-500 text-balance">Відповідає поточному стану проєкту.</span>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Категорія: Автоматизація -->
+<div id="automation" class="tab-content hidden space-y-6">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div>
+            <dt class="font-black text-lime-600 text-lg uppercase tracking-tight">Test Automation</dt>
+            <dd class="text-slate-600 mt-1">Використання програмного забезпечення для виконання тестів та порівняння фактичних результатів з очікуваними без участі людини.</dd>
+        </div>
+        <div>
+            <dt class="font-black text-lime-600 text-lg uppercase tracking-tight">JUnit / TestNG</dt>
+            <dd class="text-slate-600 mt-1">Фреймворки для написання та запуску автотестів (зокрема Unit-тестів), які ти використовуєш у Java-розробці.</dd>
+        </div>
+        <div>
+            <dt class="font-black text-lime-600 text-lg uppercase tracking-tight">Locators (XPath, CSS)</dt>
+            <dd class="text-slate-600 mt-1">Способи пошуку елементів на веб-сторінці для взаємодії з ними в автотестах (кнопки, інпути, лінки).</dd>
+        </div>
+        <div>
+            <dt class="font-black text-lime-600 text-lg uppercase tracking-tight">Page Object Model (POM)</dt>
+            <dd class="text-slate-600 mt-1">Патерн проектування, де кожна сторінка сайту представлена як окремий клас, що робить автотести легшими у підтримці.</dd>
+        </div>
+        <div class="md:col-span-2">
+            <div class="p-4 bg-lime-50 rounded-2xl border border-lime-100">
+                <dt class="font-black text-lime-800 uppercase text-sm mb-2">Коли варто автоматизувати?</dt>
+                <ul class="text-sm text-slate-700 space-y-1 list-disc list-inside">
+                    <li>Регресійне тестування (те, що повторюється щоразу).</li>
+                    <li>Smoke-тести (перевірка критичного функціоналу).</li>
+                    <li>Завдання з великим обсягом даних (Data-driven testing).</li>
+                    <li>Складні математичні розрахунки.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+<div id="lifecycle" class="tab-content hidden space-y-8">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div>
+            <dt class="font-black text-rose-600 text-lg uppercase tracking-tight">New / Open</dt>
+            <dd class="text-slate-600 mt-1 text-sm">Баг щойно знайдений і зареєстрований (New) або підтверджений і прийнятий в роботу (Open).</dd>
+        </div>
+        <div>
+            <dt class="font-black text-rose-600 text-lg uppercase tracking-tight">In Progress / Fixed</dt>
+            <dd class="text-slate-600 mt-1 text-sm">Розробник працює над виправленням (In Progress) або вже виправив код і передав на перевірку (Fixed).</dd>
+        </div>
+        <div>
+            <dt class="font-black text-rose-600 text-lg uppercase tracking-tight">Retesting</dt>
+            <dd class="text-slate-600 mt-1 text-sm">Процес перевірки тестувальником конкретного виправлення, щоб переконатися, що баг більше не відтворюється.</dd>
+        </div>
+        <div>
+            <dt class="font-black text-rose-600 text-lg uppercase tracking-tight">Closed / Reopened</dt>
+            <dd class="text-slate-600 mt-1 text-sm">Баг успішно виправлений і закритий (Closed) або виправлення не спрацювало, і баг повернуто в роботу (Reopened).</dd>
+        </div>
+        <div class="md:col-span-2">
+            <div class="p-4 bg-rose-50 rounded-2xl border border-rose-100">
+                <dt class="font-black text-rose-800 uppercase text-sm mb-2">Типові резолюції (Resolutions):</dt>
+                <ul class="text-sm text-slate-700 space-y-1 list-disc list-inside">
+                    <li><strong>Duplicate:</strong> такий баг вже існує в базі.</li>
+                    <li><strong>Wontfix:</strong> баг не буде виправлено (занадто дорого або так задумано).</li>
+                    <li><strong>Works for me:</strong> розробник не зміг відтворити баг.</li>
+                    <li><strong>Not a bug:</strong> це не баг</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+<div id="box-testing" class="tab-content hidden space-y-8">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="p-5 bg-white rounded-2xl border-2 border-slate-900 shadow-sm">
+            <dt class="font-black text-slate-900 text-xl uppercase tracking-tighter">Black Box</dt>
+            <dd class="text-slate-600 mt-2 text-sm">Тестувальник не знає внутрішнього устрою програми. Перевірка базується лише на вимогах (вхід -> вихід).</dd>
+        </div>
+        <div class="p-5 bg-white rounded-2xl border-2 border-indigo-500 shadow-sm">
+            <dt class="font-black text-indigo-700 text-xl uppercase tracking-tighter">White Box</dt>
+            <dd class="text-slate-600 mt-2 text-sm">Тестувальник має повний доступ до коду. Перевіряється внутрішня логіка, цикли та умови.</dd>
+        </div>
+        <div class="p-5 bg-white rounded-2xl border-2 border-slate-400 shadow-sm">
+            <dt class="font-black text-slate-600 text-xl uppercase tracking-tighter">Grey Box</dt>
+            <dd class="text-slate-600 mt-2 text-sm">Часткове знання системи. Наприклад, ми знаємо структуру бази даних, але тестуємо через інтерфейс.</dd>
+        </div>
+    </div>
+</div>
+<div id="principles" class="tab-content hidden space-y-6">
+    <div class="bg-amber-50 p-6 rounded-3xl mb-6 border border-amber-100">
+        <h4 class="text-amber-900 font-black uppercase italic mb-2">7 принципів ISTQB</h4>
+        <p class="text-slate-700 text-sm italic">Фундаментальні правила, на яких базується професійне тестування.</p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="p-4 border-l-4 border-amber-400 bg-white shadow-sm">
+            <span class="font-bold text-slate-800">1. Тестування показує наявність дефектів, а не їх відсутність.</span>
+        </div>
+        <div class="p-4 border-l-4 border-amber-400 bg-white shadow-sm">
+            <span class="font-bold text-slate-800">2. Вичерпне тестування неможливе.</span>
+        </div>
+        <div class="p-4 border-l-4 border-amber-400 bg-white shadow-sm">
+            <span class="font-bold text-slate-800">3. Раннє тестування (Early testing) економить час і гроші.</span>
+        </div>
+        <div class="p-4 border-l-4 border-amber-400 bg-white shadow-sm">
+            <span class="font-bold text-slate-800">4. Скупчення дефектів (Defect Clustering) — 80% багів у 20% модулів.</span>
+        </div>
+        <div class="p-4 border-l-4 border-amber-400 bg-white shadow-sm">
+            <span class="font-bold text-slate-800">5. Парадокс пестициду — тести треба постійно оновлювати.</span>
+        </div>
+        <div class="p-4 border-l-4 border-amber-400 bg-white shadow-sm">
+            <span class="font-bold text-slate-800">6. Тестування залежить від контексту (банкінг ≠ ігри).</span>
+        </div>
+        <div class="p-4 border-l-4 border-amber-400 bg-white shadow-sm">
+            <span class="font-bold text-slate-800">7. Омана про відсутність помилок — робоча програма має бути ще й зручною.</span>
+        </div>
+    </div>
+</div>
+<div id="environments" class="tab-content hidden space-y-8">
+    <div class="flex flex-col space-y-4">
+        <div class="flex items-start gap-4 p-4 bg-blue-50 rounded-2xl">
+            <div class="w-12 h-12 bg-blue-600 text-white rounded-xl flex items-center justify-center font-bold">DEV</div>
+            <div>
+                <dt class="font-black text-blue-900">Development Environment</dt>
+                <dd class="text-slate-600 text-sm">Місце, де розробники пишуть і "фіксять" код. Найбільш нестабільне середовище.</dd>
+            </div>
+        </div>
+        <div class="flex items-start gap-4 p-4 bg-emerald-50 rounded-2xl">
+            <div class="w-12 h-12 bg-emerald-600 text-white rounded-xl flex items-center justify-center font-bold">QA</div>
+            <div>
+                <dt class="font-black text-emerald-900">QA / Staging Environment</dt>
+                <dd class="text-slate-600 text-sm">Спеціальний сервер для тестувальників. Максимально наближений до реальних умов.</dd>
+            </div>
+        </div>
+        <div class="flex items-start gap-4 p-4 bg-rose-50 rounded-2xl">
+            <div class="w-12 h-12 bg-rose-600 text-white rounded-xl flex items-center justify-center font-bold">PROD</div>
+            <div>
+                <dt class="font-black text-rose-900">Production Environment</dt>
+                <dd class="text-slate-600 text-sm">Живий проєкт, з яким працюють реальні користувачі. Тестування тут проводиться вкрай обережно.</dd>
+            </div>
+        </div>
+    </div>
+</div>
+            </div>
+        </div>
+    </div>
+</section>
+</main>
+  <footer class="bg-slate-950 text-white pt-20 pb-10 px-6 border-t border-white/5">
+    <div class="max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+            <div class="lg:col-span-1">
+                <div class="text-2xl font-black mb-6 tracking-tighter">
+                    QA Learn <span class="text-indigo-500">Hub</span>
+                </div>
+                <p class="text-slate-400 leading-relaxed text-sm">
+                    Перша в Україні повністю безкоштовна екосистема для тестувальників. Наша місія — зробити якісну IT-освіту доступною для кожного, незалежно від обставин.
+                </p>
+            </div>
+            <!-- Навігація -->
+            <div>
+                <h4 class="font-bold text-sm uppercase tracking-widest mb-6 text-slate-200">Навчання</h4>
+                <ul class="space-y-4 text-slate-400 text-sm">
+                    <li><a href="courses.html" class="hover:text-white transition-colors">Курси QA</a></li>
+                    <li><a href="https://www.english4it.online" class="hover:text-white transition-colors">Технічна англійська</a></li>
+                    <li><a href="https://www.istqb.guru/istqb-study-material/" class="hover:text-white transition-colors">Підготовка до ISTQB</a></li>
+                </ul>
+            </div>
+            <!--Ресурси -->
+            <div>
+                <h4 class="font-bold text-sm uppercase tracking-widest mb-6 text-slate-200">Матеріали</h4>
+                <ul class="space-y-4 text-slate-400 text-sm">
+                    <li><a href="https://itwiki.dev/qa" class="hover:text-white transition-colors">База знань (Wiki)</a></li>
+                    <li><a href="https://www.testrail.com/blog/software-test-tools/" class="hover:text-white transition-colors">Гайди по інструментах</a></li>
+                    <li><a href="https://strongqa.com/qa-portal/testing-docs-templates" class="hover:text-white transition-colors">Шаблони документації</a></li>
+                    <li><a href="https://dou.ua" class="hover:text-white transition-colors">Кар'єрний блог</a></li>
+                </ul>
+            </div>
+            <!--Підтримка -->
+            <div>
+                <h4 class="font-bold text-sm uppercase tracking-widest mb-6 text-slate-200">Контакти</h4>
+                <div class="text-slate-400 text-sm leading-relaxed mb-4">
+                    З питань партнерства чи волонтерства пишіть на нашу пошту:
+                </div>
+                <a href="mailto:support@qalearnhub.ua" class="text-indigo-400 font-bold hover:text-indigo-300 transition-colors">
+                    support@qalearnhub.ua
+                </a>
+            </div>
+        </div>
+        <div class="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-slate-500 text-xs">
+                © 2026 QA Learn Hub. Created by Veronika Lebedovska
+            </div>
+            <div class="flex gap-8 text-xs text-slate-500 font-medium">
+                <a href="privacy.html" class="hover:text-slate-300 transition-colors">Політика конфіденційності</a>
+                <a href="terms.html" class="hover:text-slate-300 transition-colors">Умови використання</a>
+            </div>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

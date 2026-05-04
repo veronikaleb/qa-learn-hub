@@ -1,0 +1,66 @@
+/* Підключення шрифтів */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap');
+
+/* Глобальні налаштування тіла сторінки */
+body {
+    min-height: 100vh;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: #0f172a;
+    
+    /* Насичений градієнт: Лаванда -> Фіолетовий -> Білий відблиск */
+    background: linear-gradient(
+        135deg, 
+        #f5f3ff 0%,     /* Дуже світлий фіолет */
+        #ddd6fe 25%,    /* Насичена лаванда */
+        #ffffff 50%,    /* Білий акцент для чистоти */
+        #c4b5fd 75%,    /* Глибокий лавандовий */
+        #a78bfa 100%    /* Яскравий фіолетовий */
+    );
+    background-attachment: fixed;
+}
+/* Ховер-ефекти для карток */
+.feature-card:hover {
+    transform: translateY(-5px);
+    transition: all 0.3s ease;
+}
+
+.course-card {
+    transition: all 0.3s ease;
+}
+
+.term-card:hover {
+    transform: translateY(-3px);
+    transition: all 0.3s ease;
+}
+
+.job-platform-card:hover {
+    transform: scale(1.02);
+    transition: all 0.3s ease;
+}
+
+.resource-card:hover {
+    border-color: #f43f5e;
+    transform: translateY(-5px);
+    transition: all 0.3s ease;
+}
+.tab-btn.active {
+        color: #4f46e5;
+        border-bottom-color: #4f46e5;
+        background-color: white;
+    }
+/* Анімація для зображень */
+.floating {
+    animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}

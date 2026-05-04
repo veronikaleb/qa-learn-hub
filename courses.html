@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QA Learn Hub — Навчання</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="js/script.js"></script>
+</head>
+<body class="text-slate-900">
+<nav class="fixed top-4 inset-x-4 z-50">
+    <div class="max-w-7xl mx-auto">
+        <div class="bg-slate-900/80 backdrop-blur-xl border border-white/10 shadow-2xl rounded-2xl px-6 h-20 flex justify-between items-center relative overflow-hidden">
+            <div class="absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-violet-500/50 to-transparent"></div>
+            
+            <a href="index.html" class="group flex items-center gap-2">
+                <div class="w-10 h-10 bg-indigo-600 rounded-xl flex items-center justify-center text-white font-black group-hover:rotate-12 transition-transform">QA</div>
+                <span class="text-xl font-black text-white tracking-tight">Learn<span class="text-indigo-400">Hub</span></span>
+            </a>
+
+            <div class="hidden md:flex items-center space-x-1">
+                <a href="index.html" class="px-4 py-2 rounded-lg text-slate-300 font-bold hover:text-indigo-400 hover:bg-indigo-500/5 transition-all">Головна</a>
+                
+                <!-- Активний пункт: Курси -->
+                <a href="courses.html" class="relative px-4 py-2 text-indigo-400 font-bold group">
+                    Курси
+                    <span class="absolute bottom-0 left-4 right-4 h-0.5 bg-indigo-500 shadow-[0_0_12px_rgba(99,102,241,0.8)]"></span>
+                </a>
+
+                <a href="resources.html" class="px-4 py-2 rounded-lg text-slate-300 font-bold hover:text-indigo-400 hover:bg-indigo-500/5 transition-all">Ресурси</a>
+                <a href="jobs.html" class="px-4 py-2 rounded-lg text-slate-300 font-bold hover:text-indigo-400 hover:bg-indigo-500/5 transition-all">Робота</a>
+                <a href="glossary.html" class="px-4 py-2 rounded-lg text-slate-300 font-bold hover:text-indigo-400 hover:bg-indigo-500/5 transition-all">Глосарій</a>
+                <a href="aboutus.html" class="px-4 py-2 rounded-lg text-slate-300 font-bold hover:text-indigo-400 hover:bg-indigo-500/5 transition-all">Про нас</a>
+            </div>
+
+            <button id="menu-btn" class="md:hidden text-white p-2">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden mt-2 bg-slate-900/95 backdrop-blur-xl border border-white/10 rounded-2xl p-4 shadow-2xl">
+            <div class="flex flex-col space-y-2 font-bold">
+                <a href="index.html" class="px-4 py-3 text-slate-300 hover:text-indigo-400 rounded-xl">Головна</a>
+                <a href="courses.html" class="px-4 py-3 text-indigo-400 bg-indigo-500/5 rounded-xl">Курси</a>
+                <a href="resources.html" class="px-4 py-3 text-slate-300 hover:text-indigo-400 rounded-xl">Ресурси</a>
+                <a href="jobs.html" class="px-4 py-3 text-slate-300 hover:text-indigo-400 rounded-xl">Робота</a>
+                <a href="glossary.html" class="px-4 py-3 text-slate-300 hover:text-indigo-400 rounded-xl">Глосарій</a>
+                <a href="aboutus.html" class="px-4 py-3 text-slate-300 hover:text-indigo-400 rounded-xl">Про нас</a>
+            </div>
+        </div>
+    </div>
+</nav>
+<section class="relative pt-40 pb-20 px-6 overflow-hidden">
+    <div class="relative z-10 max-w-7xl mx-auto text-center">
+        <h1 class="text-4xl md:text-5xl lg:text-6xl font-black mb-6 text-slate-900 tracking-tight leading-tight">
+            Каталог <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-rose-500">курсів та стажувань</span>
+        </h1>
+        <p class="text-slate-600 text-base md:text-lg max-w-2xl mx-auto leading-relaxed font-medium">
+            Обери свій формат: від безкоштовних лекцій до професійних стажувань у топових IT-компаніях.
+        </p>
+    </div>
+</section>
+<section class="mt-12 px-6">
+    <!-- bg-white/40 та backdrop-blur-md створюють ефект скла, який гарно виглядає на загальному фоні -->
+    <div class="max-w-5xl mx-auto bg-white/40 backdrop-blur-md border border-indigo-100 rounded-[2.5rem] overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+        <div class="flex flex-col md:flex-row items-stretch">
+            
+            <!-- ТУТ МИ ПРИБРАЛИ bg-white/50 — тепер картинка "лежить" безпосередньо на фоні сторінки -->
+            <div class="w-full md:w-1/3">
+                <img src="images/qa4.jpg" alt="Важливо знати" class="w-full h-auto max-h-[250px] md:max-h-full md:h-full object-contain md:object-cover">
+            </div>
+            
+            <div class="p-8 md:p-10 md:w-2/3 flex flex-col justify-center">
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="w-2 h-8 bg-gradient-to-b from-indigo-600 to-rose-500 rounded-full"></div>
+                    <h4 class="text-xl md:text-2xl font-black text-slate-900 leading-tight">Важливо про безкоштовні курси та стажування</h4>
+                </div>
+                
+                <div class="space-y-4 text-slate-600">
+                    <p class="text-base md:text-lg leading-relaxed italic">
+                        На відміну від платних шкіл, такі компанії як <strong class="text-indigo-600">EPAM, SoftServe, Binary Studio</strong> та <strong class="text-indigo-600">Genesis</strong> не проводять набори постійно. Зазвичай реєстрація відкривається 1–3 рази на рік.
+                    </p>
+                    
+                    <div class="pt-4 border-t border-slate-100">
+                        <p class="text-sm md:text-base">
+                            <span class="inline-block px-3 py-1 bg-indigo-50 text-indigo-700 rounded-lg font-bold text-xs uppercase tracking-wider mr-2">Порада</span>
+                            Якщо зараз набір закритий — не втрачай час на очікування.[cite: 1] Вивчай базу самостійно та підпишись на розсилки, щоб першою дізнатися про старт.[cite: 1]
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+    <section class="py-12 px-6">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-3xl font-black mb-10 flex items-center gap-3">
+                <span class="bg-indigo-600 text-white p-2 rounded-lg text-sm">FREE</span> Безкоштовні курси
+            </h2>
+            
+            <div class="grid gap-6">
+                <div class="course-card bg-white p-8 rounded-[2rem] shadow-sm border border-indigo-100 flex flex-col md:flex-row justify-between items-center gap-8">
+                    <div class="flex-grow">
+                        <div class="flex items-center gap-3 mb-4 text-slate-400 text-sm">
+                            <span class="bg-indigo-100 text-indigo-700 px-3 py-1 rounded-full text-xs font-extrabold uppercase">QA</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-slate-900 mb-2">Дія Освіта</h3>
+                        <p class="text-slate-600 italic leading-relaxed">Безкоштовний освітній серіал, який познайомить вас з професією тестувальника. Є можливість отримати сертифікат</p>
+                    </div>
+                    <a href="https://osvita.diia.gov.ua/courses/qa-tester" class="w-full md:w-auto bg-indigo-600 text-white px-8 py-4 rounded-2xl font-bold hover:bg-indigo-700 transition text-center shadow-lg shadow-indigo-100">Перейти</a>
+                </div>
+                <div class="course-card bg-white p-8 rounded-[2rem] shadow-sm border border-indigo-100 flex flex-col md:flex-row justify-between items-center gap-8">
+                    <div class="flex-grow">
+                        <div class="flex items-center gap-3 mb-4 text-slate-400 text-sm">
+                            <span class="bg-indigo-100 text-indigo-700 px-3 py-1 rounded-full text-xs font-extrabold uppercase">Відбір</span>
+                            <span>Online</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-slate-900 mb-2">EPAM Automated Testing</h3>
+                        <p class="text-slate-600 italic leading-relaxed">Широкий перелік курсів з автоматизованого тестування. 
+                            Доступні курси рівня Beginner, Fundamentals, Specialization. Можна обрати напрямок на мовах програмування Java, JavaScript, Python, .NET</p>
+                    </div>
+                    <a href="https://campus.epam.ua/ua/training/5495" class="w-full md:w-auto bg-indigo-600 text-white px-8 py-4 rounded-2xl font-bold hover:bg-indigo-700 transition text-center shadow-lg shadow-indigo-100">Перейти</a>
+                </div>
+                 <div class="course-card bg-white p-8 rounded-[2rem] shadow-sm border border-indigo-100 flex flex-col md:flex-row justify-between items-center gap-8">
+                    <div class="flex-grow">
+                        <div class="flex items-center gap-3 mb-4 text-slate-400 text-sm">
+                            <span class="bg-indigo-100 text-indigo-700 px-3 py-1 rounded-full text-xs font-extrabold uppercase">Відбір</span>
+                            <span>Online</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-slate-900 mb-2">EPAM Software Testing</h3>
+                        <p class="text-slate-600 italic leading-relaxed">Один із найпрестижніших курсів. Потребує знання англійської та базової теорії для вступу. Доступні курси рівня Beginner, Fundamentals, Specialization.</p>
+                    </div>
+                    <a href="https://campus.epam.ua/ua/training/5495" class="w-full md:w-auto bg-indigo-600 text-white px-8 py-4 rounded-2xl font-bold hover:bg-indigo-700 transition text-center shadow-lg shadow-indigo-100">Перейти</a>
+                </div>
+                <div class="course-card bg-white p-8 rounded-[2rem] shadow-sm border border-indigo-100 flex flex-col md:flex-row justify-between items-center gap-8">
+                    <div class="flex-grow">
+                        <div class="flex items-center gap-3 mb-4 text-slate-400 text-sm">
+                            <span class="bg-indigo-100 text-indigo-700 px-3 py-1 rounded-full text-xs font-extrabold uppercase">Інтенсив</span>
+                            <span>Літня академія</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-slate-900 mb-2">Binary Studio Academy</h3>
+                        <p class="text-slate-600 italic leading-relaxed">Потужна літня практика. Навчання на реальних проєктах під наглядом менторів.</p>
+                    </div>
+                    <a href="https://academy.binary-studio.com/ua/technology/qa/" class="w-full md:w-auto bg-indigo-600 text-white px-8 py-4 rounded-2xl font-bold hover:bg-indigo-700 transition text-center shadow-lg shadow-indigo-100">Перейти</a>
+                </div>
+                   <div class="course-card bg-white p-8 rounded-[2rem] shadow-sm border border-indigo-100 flex flex-col md:flex-row justify-between items-center gap-8">
+                    <div class="flex-grow">
+                        <div class="flex items-center gap-3 mb-4 text-slate-400 text-sm">
+                            <span class="bg-indigo-100 text-indigo-700 px-3 py-1 rounded-full text-xs font-extrabold uppercase">QA Course</span>
+                            <span>Курс</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-slate-900 mb-2">HYS Enterprise</h3>
+                        <p class="text-slate-600 italic leading-relaxed">Це інтенсивна програма, яка вчить тестувати сайти та програми «вручну» та за допомогою коду, щоб гарантувати їхню якість. Найкращі учні після навчання отримують
+                             шанс стати частиною команди HYS Enterprise і почати працювати в IT.</p>
+                    </div>
+                    <a href="https://academy.binary-studio.com/ua/technology/qa/" class="w-full md:w-auto bg-indigo-600 text-white px-8 py-4 rounded-2xl font-bold hover:bg-indigo-700 transition text-center shadow-lg shadow-indigo-100">Перейти</a>
+                </div>
+                <div class="course-card bg-white p-8 rounded-[2rem] shadow-sm border border-indigo-100 flex flex-col md:flex-row justify-between items-center gap-8">
+                    <div class="flex-grow">
+                        <div class="flex items-center gap-3 mb-4 text-slate-400 text-sm">
+                            <span class="bg-indigo-100 text-indigo-700 px-3 py-1 rounded-full text-xs font-extrabold uppercase">QA</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-slate-900 mb-2">TechMagic Academy</h3>
+                        <p class="text-slate-600 italic leading-relaxed">Безкоштовне навчання для тих, хто хоче опанувати сучасний технологічний стек.</p>
+                    </div>
+                    <a href="https://www.techmagic.co/techmagic-academy/qa-course" class="w-full md:w-auto bg-indigo-600 text-white px-8 py-4 rounded-2xl font-bold hover:bg-indigo-700 transition text-center shadow-lg shadow-indigo-100">Перейти</a>
+                </div>
+                <div class="course-card bg-white p-8 rounded-[2rem] shadow-sm border border-red-100 flex flex-col md:flex-row justify-between items-center gap-8">
+                    <div class="flex-grow text-slate-900">
+                        <div class="flex items-center gap-3 mb-4 text-slate-400 text-sm">
+                            <span class="bg-red-100 text-red-700 px-3 py-1 rounded-full text-xs font-extrabold uppercase">YouTube</span>
+                            <span>Без реєстрації</span>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-2 text-slate-900">Курс Попелюхи</h3>
+                        <p class="text-slate-600 italic leading-relaxed">Найкращий україномовний відео-курс на YouTube. Максимально доступно про складні речі.</p>
+                    </div>
+                    <a href="https://www.youtube.com/watch?v=E3pBl_riQmQ&list=PL9mn2EBC_SSySAfIxo72mzoaskkN7RNGU" class="w-full md:w-auto bg-red-600 text-white px-8 py-4 rounded-2xl font-bold hover:bg-red-700 transition text-center shadow-lg shadow-red-100">Дивитись на YouTube</a>
+                </div>
+                
+                <div class="course-card bg-white p-8 rounded-[2rem] shadow-sm border border-red-100 flex flex-col md:flex-row justify-between items-center gap-8">
+                    <div class="flex-grow text-slate-900">
+                        <div class="flex items-center gap-3 mb-4 text-slate-400 text-sm">
+                            <span class="bg-red-100 text-red-700 px-3 py-1 rounded-full text-xs font-extrabold uppercase">YouTube</span>
+                            <span>Без реєстрації</span>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-2 text-slate-900">QA_Hub</h3>
+                        <p class="text-slate-600 italic leading-relaxed">Цей курс на YouTube є безкоштовним освітнім серіалом, який детально розбирає професію тестувальника програмного забезпечення.</p>
+                    </div>
+                    <a href="https://www.youtube.com/watch?v=DAS_fmjT97M&list=PLIDNLqiPFUBByTfaJdWjctgT-4648wj2Z" class="w-full md:w-auto bg-red-600 text-white px-8 py-4 rounded-2xl font-bold hover:bg-red-700 transition text-center shadow-lg shadow-red-100">Дивитись на YouTube</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-12 px-6">
+    <div class="max-w-5xl mx-auto">
+        <h2 class="text-3xl font-black mb-10 flex items-center gap-3 text-slate-900">
+            <span class="bg-rose-500 text-white p-2 rounded-lg text-sm">PRO</span> Платні курси
+        </h2>
+        
+        <div class="grid gap-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <script>
+                    const paidSchools = [
+                        {name: "Prog Academy", desc: "Групові заняття з ментором", link: "https://prog.academy/ua/qa"},
+                        {name: "Mate Academy", desc: "Оплата після працевлаштування", link: "https://mate.academy/courses/qa"},
+                        {name: "GoIT", desc: "Швидкий вхід в IT", link: "https://goit.global/ua/courses/qa/"},
+                        {name: "SoftServe Academy", desc: "Преміальне навчання від лідера ринку", link: "https://career.softserveinc.com/uk-ua/landings/complete-qc-engineer-course"},
+                        {name: "QALight", desc: "Центр підготовки IT-фахівців", link: "https://qalight.ua"},
+                        {name: "QA TestLab", desc: "Багато практики на реальних іграх/сайтах", link: "https://training.qatestlab.com/course/software-testing-basics-and-practice/"},
+                        {name: "GeniusLab", desc: "Комплексний підхід до QA", link: "https://genius.space/qa/wp/"},
+                        {name: "Hillel IT School", desc: "Зручний онлайн кабінет та записи", link: "https://ithillel.ua/courses/qa-manual"},
+                        {name: "Beetroot Academy", desc: "Шведська якість навчання", link: "https://beetroot.academy/courses/online/qa-manual?utm_campaign=Search+|+QA+|+Ukraine&utm_term=обучение%20тестированию&utm_source=adwords&utm_medium=ppc&hsa_acc=4588848513&hsa_cam=12076627800&hsa_grp=119296422951&hsa_ad=779538902328&hsa_src=g&hsa_tgt=kwd-295915565227&hsa_kw=обучение%20тестированию&hsa_mt=p&hsa_net=adwords&hsa_ver=3&gad_source=1&gad_campaignid=12076627800&gclid=Cj0KCQjw2MbPBhCSARIsAP3jP9ymLc2eL8MbtzaM1wAUNaw44PpQgc2WwXxin87x8hQP9-uweE01xYAaAueLEALw_wcB"}
+                    ];
+                    
+                    paidSchools.forEach(school => {
+                        document.write(`
+                            <div class="bg-white p-6 rounded-3xl shadow-sm border border-slate-200 hover:border-rose-300 transition group">
+                                <h4 class="text-xl font-bold mb-2 text-slate-900">${school.name}</h4>
+                                <p class="text-slate-500 text-sm mb-6">${school.desc}</p>
+                                <a href="${school.link}" target="_blank" class="text-rose-500 font-black text-sm group-hover:underline">Детальніше →</a>
+                            </div>
+                        `);
+                    });
+                </script>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section class="py-12 px-6 pb-24">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-3xl font-black mb-10 flex items-center gap-3 text-slate-900">
+                <span class="bg-emerald-500 text-white p-2 rounded-lg text-sm">JOB</span> Стажування (Internships)
+            </h2>
+            
+            <div class="grid gap-6">
+                <div class="course-card bg-white p-8 rounded-[2rem] shadow-sm border border-emerald-100 flex flex-col md:flex-row justify-between items-center gap-8 text-slate-900">
+                    <div class="flex-grow">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="bg-emerald-100 text-emerald-700 px-3 py-1 rounded-full text-xs font-extrabold uppercase">Trainee QA</span>
+                        </div>
+                        <h3 class="text-3xl font-bold text-slate-900 mb-3 text-slate-900">Knubisoft QA Education Center</h3>
+                        <p class="text-slate-600 leading-relaxed italic">
+                            Гарна можливість потрапити на стажування з подальшим працевлаштуванням. Реальні задачі та досвідчена команда.
+                        </p>
+                    </div>
+                    <div class="shrink-0 w-full md:w-auto text-center text-slate-900">
+                        <a href="https://dou.ua/calendar/56592/" class="inline-block w-full md:w-auto bg-emerald-600 text-white px-10 py-4 rounded-2xl font-bold hover:bg-emerald-700 shadow-lg shadow-emerald-100 transition">Дізнатись умови</a>
+                    </div>
+                </div>
+                 <div class="course-card bg-white p-8 rounded-[2rem] shadow-sm border border-emerald-100 flex flex-col md:flex-row justify-between items-center gap-8 text-slate-900">
+                    <div class="flex-grow">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="bg-emerald-100 text-emerald-700 px-3 py-1 rounded-full text-xs font-extrabold uppercase">QA Manual</span>
+                        </div>
+                        <h3 class="text-3xl font-bold text-slate-900 mb-3 text-slate-900">HYS Enterprise</h3>
+                        <p class="text-slate-600 leading-relaxed italic">
+                            Це безкоштовний практичне стажування від HYS Enterprise, який допомагає новачкам опанувати Manual та Automation QA на реальних проєктах.
+                             Навчання проходить кілька разів на рік, а найкращі випускники отримують можливість приєднатися до команди компанії.
+                        </p>
+                    </div>
+                    <div class="shrink-0 w-full md:w-auto text-center text-slate-900">
+                        <a href="https://dou.ua/calendar/55428/" class="inline-block w-full md:w-auto bg-emerald-600 text-white px-10 py-4 rounded-2xl font-bold hover:bg-emerald-700 shadow-lg shadow-emerald-100 transition">Дізнатись умови</a>
+                    </div>
+                </div>
+                <div class="course-card bg-white p-8 rounded-[2rem] shadow-sm border border-emerald-100 flex flex-col md:flex-row justify-between items-center gap-8 text-slate-900">
+                    <div class="flex-grow">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="bg-emerald-100 text-emerald-700 px-3 py-1 rounded-full text-xs font-extrabold uppercase">Internship</span>
+                        </div>
+                        <h3 class="text-3xl font-bold text-slate-900 mb-3 text-slate-900">SoftServe QA/QC Internship</h3>
+                        <p class="text-slate-600 leading-relaxed italic">
+                            Професійне стажування, де ти працюєш у команді професіоналів над комерційними проєктами.
+                        </p>
+                    </div>
+                    <div class="shrink-0 w-full md:w-auto text-center text-slate-900">
+                        <a href="https://career.softserveinc.com/uk-ua/technology/course/start-your-career-as-qc-engineer" class="inline-block w-full md:w-auto bg-emerald-600 text-white px-10 py-4 rounded-2xl font-bold hover:bg-emerald-700 shadow-lg shadow-emerald-100 transition">Дізнатись умови</a>
+                    </div>
+                </div>
+                     <div class="course-card bg-white p-8 rounded-[2rem] shadow-sm border border-emerald-100 flex flex-col md:flex-row justify-between items-center gap-8 text-slate-900">
+                    <div class="flex-grow">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="bg-emerald-100 text-emerald-700 px-3 py-1 rounded-full text-xs font-extrabold uppercase">Boot Camp</span>
+                        </div>
+                        <h3 class="text-3xl font-bold text-slate-900 mb-3 text-slate-900">Boot Camp від Kharkiv IT CLuster</h3>
+                        <p class="text-slate-600 leading-relaxed italic">
+                           Інтенсивна програма, розроблена для підготовки спеціалістів до реальної роботи в IT-індустрії через практичне навчання та менторство. Курс 
+                           фокусується на актуальних стеках технологій і допомагає студентам побудувати міцний фундамент для швидкого старту кар'єри.
+                        </p>
+                    </div>
+                    <div class="shrink-0 w-full md:w-auto text-center text-slate-900">
+                        <a href="https://career.softserveinc.com/uk-ua/technology/course/start-your-career-as-qc-engineer" class="inline-block w-full md:w-auto bg-emerald-600 text-white px-10 py-4 rounded-2xl font-bold hover:bg-emerald-700 shadow-lg shadow-emerald-100 transition">Дізнатись умови</a>
+                    </div>
+                </div>
+                <div class="course-card bg-white p-8 rounded-[2rem] shadow-sm border border-emerald-100 flex flex-col md:flex-row justify-between items-center gap-8 text-slate-900">
+                    <div class="flex-grow">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="bg-emerald-100 text-emerald-700 px-3 py-1 rounded-full text-xs font-extrabold uppercase">AQA Focus</span>
+                        </div>
+                        <h3 class="text-3xl font-bold text-slate-900 mb-3 text-slate-900">Luxe Quality AQA</h3>
+                        <p class="text-slate-600 leading-relaxed italic">
+                            Для тих, хто хоче йти в автоматизацію. Вузькоспеціалізоване стажування з акцентом на технічні навички.
+                        </p>
+                    </div>
+                    <div class="shrink-0 w-full md:w-auto text-center text-slate-900">
+                        <a href="https://dou.ua/calendar/57150/" class="inline-block w-full md:w-auto bg-emerald-600 text-white px-10 py-4 rounded-2xl font-bold hover:bg-emerald-700 shadow-lg shadow-emerald-100 transition">Дізнатись умови</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+  <footer class="bg-slate-950 text-white pt-20 pb-10 px-6 border-t border-white/5">
+    <div class="max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+            <div class="lg:col-span-1">
+                <div class="text-2xl font-black mb-6 tracking-tighter">
+                    QA Learn <span class="text-indigo-500">Hub</span>
+                </div>
+                <p class="text-slate-400 leading-relaxed text-sm">
+                    Перша в Україні повністю безкоштовна екосистема для тестувальників. Наша місія — зробити якісну IT-освіту доступною для кожного, незалежно від обставин.
+                </p>
+            </div>
+            <!-- Навігація -->
+            <div>
+                <h4 class="font-bold text-sm uppercase tracking-widest mb-6 text-slate-200">Навчання</h4>
+                <ul class="space-y-4 text-slate-400 text-sm">
+                    <li><a href="courses.html" class="hover:text-white transition-colors">Курси QA</a></li>
+                    <li><a href="https://www.english4it.online" class="hover:text-white transition-colors">Технічна англійська</a></li>
+                    <li><a href="https://www.istqb.guru/istqb-study-material/" class="hover:text-white transition-colors">Підготовка до ISTQB</a></li>
+                </ul>
+            </div>
+            <!--Ресурси -->
+            <div>
+                <h4 class="font-bold text-sm uppercase tracking-widest mb-6 text-slate-200">Матеріали</h4>
+                <ul class="space-y-4 text-slate-400 text-sm">
+                    <li><a href="https://itwiki.dev/qa" class="hover:text-white transition-colors">База знань (Wiki)</a></li>
+                    <li><a href="https://www.testrail.com/blog/software-test-tools/" class="hover:text-white transition-colors">Гайди по інструментах</a></li>
+                    <li><a href="https://strongqa.com/qa-portal/testing-docs-templates" class="hover:text-white transition-colors">Шаблони документації</a></li>
+                    <li><a href="https://dou.ua" class="hover:text-white transition-colors">Кар'єрний блог</a></li>
+                </ul>
+            </div>
+            <!--Підтримка -->
+            <div>
+                <h4 class="font-bold text-sm uppercase tracking-widest mb-6 text-slate-200">Контакти</h4>
+                <div class="text-slate-400 text-sm leading-relaxed mb-4">
+                    З питань партнерства чи волонтерства пишіть на нашу пошту:
+                </div>
+                <a href="mailto:support@qalearnhub.ua" class="text-indigo-400 font-bold hover:text-indigo-300 transition-colors">
+                    support@qalearnhub.ua
+                </a>
+            </div>
+        </div>
+        <div class="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-slate-500 text-xs">
+                © 2026 QA Learn Hub. Created by Veronika Lebedovska
+            </div>
+            <div class="flex gap-8 text-xs text-slate-500 font-medium">
+                <a href="privacy.html" class="hover:text-slate-300 transition-colors">Політика конфіденційності</a>
+                <a href="terms.html" class="hover:text-slate-300 transition-colors">Умови використання</a>
+            </div>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
